@@ -1,1 +1,1 @@
-Written for Ashfall 1.0.0-rc15, Minecraft 26.3 Fabric.
+Written for Ashfall 9.10.0, Minecraft 26.3 Fabric.

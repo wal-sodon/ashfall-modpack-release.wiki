@@ -2,11 +2,11 @@ Building type decides the loot. Containers refill with new rolls about a week af
 
 | Item | Best sources |
 | --- | --- |
-| <img src="images/weapon_parts.png" width="24" height="24" alt=""> **Weapon Parts** | Kiln & Co. office ~51%, police armory ~45%, the police station ~20%, workshops ~10%, supply drops ~50%. Also crash sites ~35%, bosses, district rewards. No recipe |
+| <img src="images/weapon_parts.png" width="24" height="24" alt=""> **Weapon Parts** | Kiln & Co. office ~51%, police armory ~45%, police stations ~20%, workshops ~10%, supply drops ~50%. Also crash sites ~35%, bosses, district rewards. No recipe |
 | <img src="images/antibiotics.png" width="24" height="24" alt=""> **Antibiotics** | Hospital cache ~60%, hospitals ~29%, pharmacies ~16%, clinics ~13%, homes ~2%. Also Patient Zero, horde drops and the Mission reward. No recipe |
 | <img src="images/wire_spool.png" width="24" height="24" alt=""> **Wire Spools** | Homes, shops, offices, workshops, warehouses and electronics stores. Or craft from Scrap Electronics |
 | <img src="images/scrap_metal.png" width="24" height="24" alt=""> **Scrap Metal** | Almost every building, horde drops and special infected |
-| <img src="images/cell_pack_standard.png" width="24" height="24" alt=""> **Charged Cell Packs** | Rare. Small in homes, shops, offices and stations. Standard in electronics stores and warehouses. All three in the police station |
+| <img src="images/cell_pack_standard.png" width="24" height="24" alt=""> **Charged Cell Packs** | Rare. Small in homes, shops, offices and stations. Standard in electronics stores and warehouses. All three in police stations |
 | <img src="images/energy_cell.png" width="24" height="24" alt=""> **Energy Cells** | Craft them. Brutes drop one 50% of the time, screamers 30%, bloated 8% |
 | <img src="images/focusing_lens.png" width="24" height="24" alt=""> **Focusing Lenses** | Crash sites (70%), electronics stores, museums, the police armory, the South Slope reward, the Wreck hull, Patient Zero and the Juggernaut |
 | <img src="images/resonance_crystal.png" width="24" height="24" alt=""> **Resonance Crystals** | One guaranteed from each story boss. Crash sites 5% |
@@ -42,7 +42,7 @@ Inside a factory: shelves of containers on a wide floor, with galleries above.
 
 <img src="images/bldg-police.jpg" width="427" alt="A grey two-storey building with blue stripes">
 
-**The police station** at `-48, 24` Downtown is the only one in the world. Weapon Parts, bandages, Cell Packs, riot armour, and the armory cache inside.
+**Police stations** are grey with blue stripes and turn up in every district except the wasteland, about as often as town halls. Weapon Parts, bandages, Cell Packs and riot armour. Only the one at `-48, 24` Downtown has the armory cache.
 
 <img src="images/bldg-government.jpg" width="427" alt="A pink-brown civic building with a colonnade of windows">
 
