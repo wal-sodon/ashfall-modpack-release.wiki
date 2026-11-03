@@ -24,7 +24,7 @@ Other fortified blocks: iron blocks, iron bars, iron doors and trapdoors, copper
 | <img src="images/energy_cell.png" width="24" height="24" alt=""> **Energy Cell** | 16 | Holds 240 energy, enough for 8 Small or 2 Heavy packs. Fuels the Field Charger and powers substations (4 each). 16 go into the Grid Uplink, and each one buys 45 s of Surge in the finale. |
 | <img src="images/cell_pack_small.png" width="24" height="24" alt=""> **Cell Packs** | 1 | Small 30, Standard 60, Heavy 120 energy. They never wear out. Reload with R. |
 | <img src="images/battery.png" width="24" height="24" alt=""> **Battery** | 16 | Everyday salvage. Goes into Energy Cells, Volt Blasters, Grid Couplers, Field Chargers and Cell Regulators. |
-| <img src="images/weapon_parts.png" width="24" height="24" alt=""> **Weapon Parts** | 64 | Found only. Goes into Grid Couplers (2 each), the Pulse Carbine and the Heat Sink, Cell Regulator and Overcharger. |
+| <img src="images/weapon_parts.png" width="24" height="24" alt=""> **Weapon Parts** | 64 | Found only. Goes into Grid Couplers (1 each), the Pulse Carbine and the Heat Sink, Cell Regulator and Overcharger. |
 | <img src="images/focusing_lens.png" width="24" height="24" alt=""> **Focusing Lens** | 16 | Found only. The Pulse Carbine needs 1, the Overcharger 2 and the Uplink Frame 4. |
 | <img src="images/resonance_crystal.png" width="24" height="24" alt=""> **Resonance Crystal** | 16 | Epic and fireproof. Powers Plasma Blades (it wears down with hits) and the Uplink Frame (3). One guaranteed from each story boss. |
 | <img src="images/capacitor_bank.png" width="24" height="24" alt=""> **Capacitor Bank** | 4 | 8 Energy Cells around a Grid Coupler. The Grid Uplink needs 2. |

@@ -17,7 +17,7 @@ City streets sit at two heights at most, one 6-block step apart, so you can walk
 
 - **Districts by danger:** Montford (start), River Arts and South Slope (tier 2), Downtown (tier 3), Mission (tier 4), the ridge past x 1700 (tier 5).
 - **Crash sites** are scattered across the wasteland and the ridge, more than 1.6 km from Downtown.
-- Ordinary police stations, workshops, offices and shops are generated randomly, so they differ between worlds.
+- The police station is the only one in the world. Workshops, offices, shops and the rest are generated randomly, so they differ between worlds (see [Building types](Where-to-find-things#building-types)).
 
 ---
 

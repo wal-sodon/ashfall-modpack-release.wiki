@@ -79,7 +79,7 @@ Every crafting and cooking recipe in the pack, generated from the mod's recipe f
 | Result | Recipe | Ingredients |
 | --- | --- | --- |
 | <img src="images/capacitor_bank.png" width="24" height="24" alt=""> **Capacitor Bank** | <code>E&nbsp;E&nbsp;E<br>E&nbsp;C&nbsp;E<br>E&nbsp;E&nbsp;E</code> | E Energy Cell, C Grid Coupler |
-| <img src="images/grid_coupler.png" width="24" height="24" alt=""> **Grid Coupler** | <code>C&nbsp;S&nbsp;C<br>W&nbsp;B&nbsp;W</code> | B Battery, C Wire Spool, S Scrap Electronics, W Weapon Parts |
+| <img src="images/grid_coupler.png" width="24" height="24" alt=""> **Grid Coupler** | <code>C&nbsp;S&nbsp;C<br>W&nbsp;B&nbsp;M</code> | B Battery, C Wire Spool, M Scrap Metal, S Scrap Electronics, W Weapon Parts |
 | <img src="images/grid_uplink.png" width="24" height="24" alt=""> **Grid Uplink** | <code>C&nbsp;B&nbsp;C<br>.&nbsp;F&nbsp;.<br>C&nbsp;B&nbsp;C</code> | F Uplink Frame, B Capacitor Bank, C Grid Coupler |
 | <img src="images/uplink_frame.png" width="24" height="24" alt=""> **Uplink Frame** | <code>L&nbsp;R&nbsp;L<br>C&nbsp;R&nbsp;C<br>L&nbsp;R&nbsp;L</code> | R Resonance Crystal, L Focusing Lens, C Grid Coupler |
 

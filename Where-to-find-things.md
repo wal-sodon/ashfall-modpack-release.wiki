@@ -2,11 +2,11 @@ Building type decides the loot. Containers refill with new rolls about a week af
 
 | Item | Best sources |
 | --- | --- |
-| <img src="images/weapon_parts.png" width="24" height="24" alt=""> **Weapon Parts** | Kiln & Co. office ~51%, police armory ~45%, police stations ~16%, workshops ~4%. Also crash sites ~35%, bosses, district rewards. No recipe |
+| <img src="images/weapon_parts.png" width="24" height="24" alt=""> **Weapon Parts** | Kiln & Co. office ~51%, police armory ~45%, the police station ~20%, workshops ~10%, supply drops ~50%. Also crash sites ~35%, bosses, district rewards. No recipe |
 | <img src="images/antibiotics.png" width="24" height="24" alt=""> **Antibiotics** | Hospital cache ~60%, hospitals ~29%, pharmacies ~16%, clinics ~13%, homes ~2%. Also Patient Zero, horde drops and the Mission reward. No recipe |
 | <img src="images/wire_spool.png" width="24" height="24" alt=""> **Wire Spools** | Homes, shops, offices, workshops, warehouses and electronics stores. Or craft from Scrap Electronics |
 | <img src="images/scrap_metal.png" width="24" height="24" alt=""> **Scrap Metal** | Almost every building, horde drops and special infected |
-| <img src="images/cell_pack_standard.png" width="24" height="24" alt=""> **Charged Cell Packs** | Rare. Small in homes, shops, offices and stations. Standard in electronics stores and warehouses. All three in police stations |
+| <img src="images/cell_pack_standard.png" width="24" height="24" alt=""> **Charged Cell Packs** | Rare. Small in homes, shops, offices and stations. Standard in electronics stores and warehouses. All three in the police station |
 | <img src="images/energy_cell.png" width="24" height="24" alt=""> **Energy Cells** | Craft them. Brutes drop one 50% of the time, screamers 30%, bloated 8% |
 | <img src="images/focusing_lens.png" width="24" height="24" alt=""> **Focusing Lenses** | Crash sites (70%), electronics stores, museums, the police armory, the South Slope reward, the Wreck hull, Patient Zero and the Juggernaut |
 | <img src="images/resonance_crystal.png" width="24" height="24" alt=""> **Resonance Crystals** | One guaranteed from each story boss. Crash sites 5% |
@@ -15,6 +15,54 @@ Building type decides the loot. Containers refill with new rolls about a week af
 | **Backpacks** | Traveler's Backpacks can't be crafted, only found (see [Bags](Survival-basics#bags)): gyms, schools, hotels, stations, warehouses, police and fire stations ~2%, homes ~1%, the police armory, and Breach supply caches. Once you have one, the usual upgrades and themed versions still craft from it. The small **Satchel** (9 slots) is craftable and sometimes found in homes, shops and schools |
 | <img src="images/glass_shard.png" width="24" height="24" alt=""> **Glass** | Break windows for Glass Shards, or smelt sand from riverbanks |
 | Redstone | Offices, electronics stores, or mining deep underground. Only needed to power lamps now |
+
+## Building types
+
+Big buildings that span several chunks always have the same type: a factory is a workshop, a town hall is a government building, and so on. Ordinary one-chunk buildings take their type from the district they stand in, so the same block of flats is a home in Montford, an office Downtown and a warehouse in River Arts. These photos are from one world; yours will be arranged differently.
+
+<img src="images/bldg-home.jpg" width="427" alt="A dark brown two-storey house with a porch">
+
+**Homes** are most one-chunk buildings in Montford, the suburbs, South Slope and the wasteland. Food, water, cloth, matches, batteries and the odd bandage.
+
+<img src="images/bldg-shop.jpg" width="427" alt="A grey four-storey block with tall windows">
+
+**Shops** are one kind of tall block in Montford and the suburbs (like this one), plus open-air shopping centres. Food, batteries, tape, Wire Spools and some electronics.
+
+<img src="images/bldg-office.jpg" width="427" alt="A long brick office block with rows of windows">
+
+**Offices** are the huge multi-chunk blocks anywhere, and every one-chunk building Downtown. Batteries, Scrap Electronics, Wire Spools, paper and redstone.
+
+<img src="images/bldg-workshop.jpg" width="427" alt="A dark stone factory with tall glass panels">
+
+**Workshops** are the factories, the substations, and some small buildings in River Arts. The best renewable source of Weapon Parts after the police station, plus tape, scrap, nails and Wire Spools.
+
+<img src="images/bldg-workshop-inside.jpg" width="427" alt="A factory floor lined with shelves of chests">
+
+Inside a factory: shelves of containers on a wide floor, with galleries above.
+
+<img src="images/bldg-police.jpg" width="427" alt="A grey two-storey building with blue stripes">
+
+**The police station** at `-48, 24` Downtown is the only one in the world. Weapon Parts, bandages, Cell Packs, riot armour, and the armory cache inside.
+
+<img src="images/bldg-government.jpg" width="427" alt="A pink-brown civic building with a colonnade of windows">
+
+**Government buildings** are the town halls. Food, batteries, bandages, some Weapon Parts and riot armour.
+
+<img src="images/bldg-pharmacy.jpg" width="427" alt="A grey shopfront with a green cross">
+
+**Pharmacies** have a green cross. This is the one next to the safehouse; others are larger multi-chunk stores. Bandages and antibiotics.
+
+<img src="images/bldg-warehouse.jpg" width="427" alt="A dark brick block with small windows">
+
+**Warehouses** are most one-chunk buildings in River Arts. Tape, scrap, lighter fluid, Wire Spools, standard Cell Packs and backpacks.
+
+<img src="images/bldg-electronics.jpg" width="427" alt="A wide dark building with full-height glass">
+
+**Electronics stores** are the wide two-chunk centres. Scrap Electronics, batteries, Wire Spools, Focusing Lenses and Cell Packs.
+
+<img src="images/bldg-school.jpg" width="427" alt="A dark brown library with large windows">
+
+**Schools** are the libraries. Paper, books, food and the occasional backpack or Satchel.
 
 ## Bosses
 

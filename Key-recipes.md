@@ -27,7 +27,7 @@ Key: S Scrap Metal, E Scrap Electronics, T Duct Tape, A Alloy Plate, W Wire Spoo
 | <img src="images/energy_cell.png" width="24" height="24" alt=""> **Energy Cell** | <code>W&nbsp;W&nbsp;W<br>W&nbsp;B&nbsp;W<br>W&nbsp;W&nbsp;W</code> | 8 W, 1 B |
 | <img src="images/field_charger_front.png" width="24" height="24" alt=""> **Field Charger** | <code>A&nbsp;W&nbsp;A<br>E&nbsp;W&nbsp;B<br>A&nbsp;W&nbsp;A</code> | 4 A, 3 W, 1 E, 1 B |
 | <img src="images/rapid_charger_front.png" width="24" height="24" alt=""> **Rapid Charger** | <code>A&nbsp;E&nbsp;A<br>W&nbsp;F&nbsp;W<br>A&nbsp;E&nbsp;A</code> | 4 A, 2 E, 2 W, 1 Field Charger (F). Charges 3× as fast |
-| <img src="images/grid_coupler.png" width="24" height="24" alt=""> Grid Coupler | – | 2 W, 1 E, 2 P, 1 B. Check REI or the recipe book for the layout |
+| <img src="images/grid_coupler.png" width="24" height="24" alt=""> Grid Coupler | – | 2 W, 1 E, 1 P, 1 B, 1 S. Check REI or the recipe book for the layout |
 
 ## Base building
 

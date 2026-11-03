@@ -19,7 +19,7 @@ For comparison, vanilla iron is 15 armour and leather 7. Durability is the mater
 
 - **Scavenger:** craft it from Cloth, Duct Tape and Scrap Metal (see [All recipes](All-recipes)). Also found in homes, shops, workshops, warehouses and horde drops. Walkers occasionally wear a piece.
 - **Hazmat:** hospitals, clinics, pharmacies, fire stations, the hospital supply cache and Patient Zero. Patients sometimes wear a piece and can drop it.
-- **Riot:** police stations, the police armory, government buildings, crash sites and the bosses. Armoured zombies occasionally wear it (about 1 in 5 of those with gear) and can drop it, and brutes have a 5% chance to drop a piece.
+- **Riot:** the police station and its armory, government buildings, crash sites and the bosses. Armoured zombies occasionally wear it (about 1 in 5 of those with gear) and can drop it, and brutes have a 5% chance to drop a piece.
 - Repair Scavenger with Cloth, Hazmat with Cloth or Duct Tape, and Riot with Scrap Metal at an anvil.
 
 ---
