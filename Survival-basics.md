@@ -129,6 +129,22 @@ Build a **Shortwave Set** (recipe on [Key recipes](Key-recipes)) and put it in y
 - The **HUD line** under your objective and an aqua diamond on the Grid Map point to the job. The Field Radio shows its distance, direction and time left.
 - Unanswered calls go quiet the next morning. A job that runs out of time is lost, and anything it left behind disappears.
 
+## Graffiti marks
+
+Craft a **Spray Can** (2 Scrap Metal and any dye, 32 sprays) and mark walls for yourself and your party. Right-click the side of a block to spray; spraying over a mark replaces it. Sneak and right-click to change the symbol. Floors and ceilings can't be marked.
+
+| Symbol | Colour |
+| --- | --- |
+| **Cleared** | Green |
+| **Danger** | Red |
+| **Loot** | Yellow |
+| **Safehouse** | Blue |
+| **Arrows** (up, down, left, right) | White |
+
+- **Cleared marks keep watch.** Spray one on a building that still has zombies inside and it gets an orange "?", with "You hear movement inside". It turns plain once the building is cleared, and greys out when the building refills after its 7 days.
+- **On the Grid Map** (`G`), your Cleared, Danger, Loot and Safehouse marks show as small symbols, along with your party's. Hover one to read it.
+- A mark breaks with one hit, drops nothing, makes no noise and doesn't block anything.
+
 ## Quiet weapons
 
 Guns are loud, but melee makes no noise at all. The scrap melee weapons, the Nail Launcher and the Bottle Lure are on [Weapons and ammo](Weapons-and-ammo#quiet-weapons).

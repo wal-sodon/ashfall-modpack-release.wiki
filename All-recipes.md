@@ -7,6 +7,7 @@ Every crafting and cooking recipe in the pack, generated from the mod's recipe f
 | <img src="images/wire_spool.png" width="24" height="24" alt=""> **Wire Spool** ×2 | Shapeless | 1 Scrap Electronics |
 | <img src="images/bandage.png" width="24" height="24" alt=""> **Bandage** | Shapeless | 2 Cloth |
 | **Rain Collector** | <code>S&nbsp;.&nbsp;S<br>S&nbsp;G&nbsp;S<br>T&nbsp;S&nbsp;T</code> | S Scrap Metal, G Glass Shard, T Duct Tape |
+| <img src="images/spray_can.png" width="24" height="24" alt=""> **Spray Can** | Shapeless | 2 Scrap Metal, 1 any dye |
 | <img src="images/cloth.png" width="24" height="24" alt=""> **Cloth** | Shapeless | 4 String |
 | <img src="images/cloth.png" width="24" height="24" alt=""> **Cloth** ×3 | Shapeless | 1 any wool |
 | **Glass** | <code>S&nbsp;S<br>S&nbsp;S</code> | S Glass Shard |
@@ -35,6 +36,7 @@ Every crafting and cooking recipe in the pack, generated from the mod's recipe f
 | Result | Recipe | Ingredients |
 | --- | --- | --- |
 | <img src="images/bottle_lure.png" width="24" height="24" alt=""> **Bottle Lure** | Shapeless | 1 Glass Bottle, 1 Scrap Metal |
+| <img src="images/crowbar.png" width="24" height="24" alt=""> **Crowbar** | <code>.&nbsp;.&nbsp;I<br>.&nbsp;I&nbsp;.<br>S&nbsp;.&nbsp;.</code> | I Iron Ingot, S Scrap Metal |
 | <img src="images/nail_launcher.png" width="24" height="24" alt=""> **Nail Launcher** | <code>S&nbsp;S&nbsp;W<br>.&nbsp;E&nbsp;B</code> | S Scrap Metal, W Wire Spool, E Scrap Electronics, B Battery |
 | <img src="images/nails.png" width="24" height="24" alt=""> **Nails** ×8 | Shapeless | 1 Scrap Metal |
 | <img src="images/pipe_wrench.png" width="24" height="24" alt=""> **Pipe Wrench** | <code>S&nbsp;.&nbsp;S<br>.&nbsp;S&nbsp;.<br>.&nbsp;T&nbsp;.</code> | S Scrap Metal, T Duct Tape |

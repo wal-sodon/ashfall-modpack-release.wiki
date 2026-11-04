@@ -17,7 +17,17 @@ Three cheap base defences, made from Scrap Metal and iron nuggets (recipes on [A
 | --- | --- |
 | **Rattle Box** | Right-click to wind it. For 30 seconds it rattles loud enough for zombies to hear it **32 blocks** away, then rings once. Use it to pull a crowd away from your base or onto spikes. 10 seconds to rewind. |
 | **Tripline Alarm** | Hang it on a wall. When a zombie comes into the 5×5 area in front of it, it rings a bell that only players hear: you, wherever you are, and anyone within 96 blocks. The action bar says which way and how far ("Alarm tripped to the north-east, 40 m"). It also gives a redstone signal while a zombie is there. Zombies don't hear it. |
-| **Spike Strip** | A thin bed of nails. Everything that walks over it slows down, and zombies take 2 damage a second. Players are never hurt. Zombies still walk onto it. Each hit can wear it down, shown by missing nails and rust. Right-click with an iron nugget to repair it. Worn out, it breaks into Scrap Metal. |
+| **Spike Strip** | A thin bed of nails. Everything that walks over it slows down, and zombies take 2 damage a second. Players and pets are never hurt. Zombies still walk onto it. Each hit can wear it down, shown by missing nails and rust. Right-click with an iron nugget to repair it. Worn out, it breaks into Scrap Metal. |
+
+## Dogs
+
+**Stray Dogs** roam the residential zones (Montford and the suburbs). Tame one with **Rotten Flesh** or a bone: each piece has a 1 in 3 chance. Strays are rare: each part of the map only ever gets one, so a stray that dies or is tamed is not replaced. Ordinary wolves can be tamed the same way.
+
+- **Guard:** a tamed dog that isn't sitting attacks zombies it can see within 12 blocks of you. Its bite is light (2 damage), so it's a helper, not a weapon.
+- **Growl:** a dog notices zombies within 16 blocks, even while sitting, and warns you if you're within 64 blocks: "Your dog growls: zombies to the north-east, 12 m". It waits 10 seconds between growls.
+- **Silent:** dogs never make noise that draws zombies.
+- **Fast travel:** your tamed dogs within 10 blocks come along, unless they're sitting, leashed or riding something.
+- **No friendly fire:** Nothing you or your friends do can hurt a pet: weapons, explosions and traps all spare it. Zombies can still kill it.
 
 ## Fast travel: the transit network
 

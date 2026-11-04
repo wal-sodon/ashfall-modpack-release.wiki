@@ -2,7 +2,7 @@ Building type decides the loot. Containers refill with new rolls about a week af
 
 | Item | Best sources |
 | --- | --- |
-| <img src="images/weapon_parts.png" width="24" height="24" alt=""> **Weapon Parts** | Kiln & Co. office ~51%, police armory ~45%, police stations ~20%, workshops ~10%, supply drops ~50%. Also crash sites ~35%, bosses, district rewards. No recipe |
+| <img src="images/weapon_parts.png" width="24" height="24" alt=""> **Weapon Parts** | Kiln & Co. office ~51%, police armory ~45%, police stations ~25%, workshops ~13%, town halls ~9%, supply drops ~50%. Also crash sites ~35%, bosses, district rewards. No recipe |
 | <img src="images/antibiotics.png" width="24" height="24" alt=""> **Antibiotics** | Hospital cache ~60%, hospitals ~29%, pharmacies ~16%, clinics ~13%, homes ~2%. Also Patient Zero, horde drops and the Mission reward. No recipe |
 | <img src="images/wire_spool.png" width="24" height="24" alt=""> **Wire Spools** | Homes, shops, offices, workshops, warehouses and electronics stores. Or craft from Scrap Electronics |
 | <img src="images/scrap_metal.png" width="24" height="24" alt=""> **Scrap Metal** | Almost every building, horde drops and special infected |
@@ -63,6 +63,15 @@ Inside a factory: shelves of containers on a wide floor, with galleries above.
 <img src="images/bldg-school.jpg" width="427" alt="A dark brown library with large windows">
 
 **Schools** are the libraries. Paper, books, food and the occasional backpack or Satchel.
+
+## Building keys and Strongboxes
+
+Some banks, police stations, offices, hotels, pharmacies and other high-value buildings (about 2 in 5) hide a locked **Strongbox** on one floor. It holds better loot than the shelves around it, more so in harder districts: supplies, valuables, attachments, Cell Packs, and in the toughest districts a small chance of a rare blaster.
+
+- **The key:** one zombie in that building carries a **Building Key** and drops it when it dies. The key's tooltip says which building it opens ("Key: Bank at X, Z"). Right-click the box with the right key to open it quietly; the key is used up.
+- **The Crowbar:** no key? Hold right-click on the box with a Crowbar for 4 seconds to force it. It's loud (zombies hear it 24 blocks away) and costs 10 durability. The Crowbar is also a decent melee weapon (4.5 damage).
+- A locked Strongbox can't be broken, blown up, emptied by a hopper or broken by zombies. Once open it stays open, and you can mine it with a pickaxe and take it home as an 18-slot chest.
+- Each building gets one box, ever: it doesn't come back when the building refills.
 
 ## Bosses
 
