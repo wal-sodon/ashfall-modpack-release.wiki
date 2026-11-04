@@ -67,12 +67,16 @@ Every crafting and cooking recipe in the pack, generated from the mod's recipe f
 | Result | Recipe | Ingredients |
 | --- | --- | --- |
 | <img src="images/reinforced_door.png" width="24" height="24" alt=""> **Reinforced Door** | <code>A&nbsp;A<br>P&nbsp;P<br>A&nbsp;A</code> | A Alloy Plate, P any planks |
+| **Shortwave Set** | <code>.&nbsp;W&nbsp;.<br>C&nbsp;E&nbsp;C<br>C&nbsp;B&nbsp;C</code> | W Wire Spool, C Copper Ingot, E Scrap Electronics, B Battery |
 | **Copper Lantern** | <code>X&nbsp;X&nbsp;X<br>X&nbsp;E&nbsp;X<br>X&nbsp;X&nbsp;X</code> | E Scrap Electronics, X Copper Nugget |
 | **Lantern** | <code>X&nbsp;X&nbsp;X<br>X&nbsp;E&nbsp;X<br>X&nbsp;X&nbsp;X</code> | E Scrap Electronics, X Iron Nugget |
 | **Redstone Lamp** | <code>.&nbsp;R&nbsp;.<br>R&nbsp;E&nbsp;R<br>.&nbsp;G&nbsp;.</code> | E Scrap Electronics, G Glass, R Wire Spool |
 | **Soul Lantern** | <code>X&nbsp;X&nbsp;X<br>X&nbsp;E&nbsp;X<br>X&nbsp;S&nbsp;X</code> | E Scrap Electronics, S any soul fire base blocks, X Iron Nugget |
 | **Barricade** ×2 | <code>P&nbsp;S&nbsp;P<br>P&nbsp;S&nbsp;P</code> | P any planks, S Scrap Metal |
+| **Rattle Box** | <code>.&nbsp;N&nbsp;.<br>S&nbsp;G&nbsp;S<br>S&nbsp;S&nbsp;S</code> | N Iron Nugget, S Scrap Metal, G Glass Shard |
 | **Reinforced Planks** ×4 | <code>N&nbsp;P&nbsp;N<br>P&nbsp;N&nbsp;P<br>N&nbsp;P&nbsp;N</code> | N Iron Nugget, P Oak Planks |
+| **Spike Strip** ×2 | <code>N&nbsp;N&nbsp;N<br>S&nbsp;S&nbsp;S</code> | N Iron Nugget, S Scrap Metal |
+| **Tripline Alarm** | <code>S&nbsp;R&nbsp;S<br>N&nbsp;T&nbsp;N</code> | S Scrap Metal, R Redstone, N Iron Nugget, T String |
 
 ## Grid and endgame
 

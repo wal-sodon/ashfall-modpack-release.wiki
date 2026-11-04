@@ -39,6 +39,7 @@ Key: S Scrap Metal, E Scrap Electronics, T Duct Tape, A Alloy Plate, W Wire Spoo
 | Redstone Lamp | <code>.&nbsp;W&nbsp;.<br>W&nbsp;E&nbsp;W<br>.&nbsp;G&nbsp;.</code> | 3 W, 1 E, 1 Glass (G). Never burns out |
 | Lantern | <code>N&nbsp;N&nbsp;N<br>N&nbsp;E&nbsp;N<br>N&nbsp;N&nbsp;N</code> | 8 iron nuggets, 1 E. Never burns out |
 | **Bunker Core** | <code>A&nbsp;S&nbsp;A<br>S&nbsp;C&nbsp;S<br>A&nbsp;S&nbsp;A</code> | 4 Alloy Plate (A), 4 Scrap Metal (S), 1 Energy Cell (C). 8 Scrap Metal in all, no iron |
+| **Shortwave Set** | <code>.&nbsp;W&nbsp;.<br>C&nbsp;E&nbsp;C<br>C&nbsp;B&nbsp;C</code> | 1 Wire Spool (W), 4 copper ingots (C), 1 Scrap Electronics (E), 1 Battery (B). Picks up [radio jobs](Survival-basics#radio-jobs) |
 | Weaponsmith Bench | <code>S&nbsp;E&nbsp;S<br>T&nbsp;X&nbsp;T<br>P&nbsp;.&nbsp;P</code> | 2 S, 1 E, 2 T, 1 crafting table (X), 2 planks (P) |
 
 > **Iron without mining:** nuggets from Scrap Metal craft up into ingots (9 nuggets) and iron blocks (9 ingots). The Bunker Core no longer needs any: smelt Scrap Metal into Alloy Plate instead.

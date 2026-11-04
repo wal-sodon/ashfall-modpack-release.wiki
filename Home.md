@@ -1,7 +1,5 @@
 *Asheville has gone dark*
 
-# Ashfall Field Manual
-
 Ashfall is a zombie-survival modpack for Minecraft 26.3. A crashed vessel, the Wreck, brought a virus and strange energy technology to Asheville. You start in a safehouse on the edge of the dead city. Your goal is to scavenge, arm up, retake the city one district at a time and turn the power back on.
 
 ## How to use this manual

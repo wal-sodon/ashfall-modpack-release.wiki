@@ -115,6 +115,20 @@ Opening containers makes noise, so a backpack hunt through a big building can pu
 - Inside: a charged Cell Pack or Energy Cell, food, water, bandages, parts, and sometimes antibiotics, an attachment or a Grid Coupler.
 - **Miss the deadline and it's lost.** The Field Radio shows the distance, direction and time left.
 
+## Radio jobs
+
+Build a **Shortwave Set** (recipe on [Key recipes](Key-recipes)) and put it in your base. From day 2, every morning it picks up **2 calls** about real buildings 150 to 600 blocks from a set. Right-click the set to hear them, and click **[Accept]** to take one. One job runs at a time, shared by the whole server, and you have **one day** to finish it.
+
+| Call | What you find | Done when |
+| --- | --- | --- |
+| **Supplies** | A chest of supplies on the ground floor of a pharmacy, grocery, shop, house or workshop | You open the chest |
+| **Nest** | A pack of zombies (7 to 15, more in harder districts) inside a school, office block, hotel or warehouse | Every one is dead. A reward chest then appears on the ground floor |
+| **Distress call** | A red Distress Beacon on the top floor of a hotel, office block or house. It's loud: zombies hear it 40 blocks away | You stay within 6 blocks of the beacon for **60 seconds** while zombies come up the stairs. It turns into a reward chest, and the caller leaves a note |
+
+- **Rewards** are food, water, bandages and parts, plus Cell Packs and attachments for nests and distress calls. Jobs in Downtown, the Mission and the ridge pay more.
+- The **HUD line** under your objective and an aqua diamond on the Grid Map point to the job. The Field Radio shows its distance, direction and time left.
+- Unanswered calls go quiet the next morning. A job that runs out of time is lost, and anything it left behind disappears.
+
 ## Quiet weapons
 
 Guns are loud, but melee makes no noise at all. The scrap melee weapons, the Nail Launcher and the Bottle Lure are on [Weapons and ammo](Weapons-and-ammo#quiet-weapons).

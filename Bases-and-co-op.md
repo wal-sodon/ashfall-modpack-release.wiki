@@ -9,6 +9,16 @@ Anyone can open its doors, chests and barrels, use its furnaces and beds, read b
 - You respawn at your core first, then your bed, then the nearest safe zone. After respawning you get 10 seconds of protection, which ends when you attack.
 - Right-click the core with an empty hand to open the **transit network** (below).
 
+## Traps and lures
+
+Three cheap base defences, made from Scrap Metal and iron nuggets (recipes on [All recipes](All-recipes)). Zombies can break all of them.
+
+| Block | What it does |
+| --- | --- |
+| **Rattle Box** | Right-click to wind it. For 30 seconds it rattles loud enough for zombies to hear it **32 blocks** away, then rings once. Use it to pull a crowd away from your base or onto spikes. 10 seconds to rewind. |
+| **Tripline Alarm** | Hang it on a wall. When a zombie comes into the 5×5 area in front of it, it rings a bell that only players hear: you, wherever you are, and anyone within 96 blocks. The action bar says which way and how far ("Alarm tripped to the north-east, 40 m"). It also gives a redstone signal while a zombie is there. Zombies don't hear it. |
+| **Spike Strip** | A thin bed of nails. Everything that walks over it slows down, and zombies take 2 damage a second. Players are never hurt. Zombies still walk onto it. Each hit can wear it down, shown by missing nails and rust. Right-click with an iron nugget to repair it. Worn out, it breaks into Scrap Metal. |
+
 ## Fast travel: the transit network
 
 Travel instantly between your stops, paid for with **Cell Pack charge**.
