@@ -58,6 +58,7 @@ The day tier rises on days 14, 28, 45, 65 and 90. The siege tier is the higher o
 - **80% fewer zombies** spawning from the dark across the district.
 - **Free charging:** Field Chargers and Power Relays in the district need no cells.
 - **A reward cache** at the core, one per player, plus the district's extra from the table above.
+- **A trader** at the substation, with the district's own stock (see [Traders](Survivors#traders)).
 - **The lights come back:** dead lamps become Grid Lamps as you explore. Lit streets draw zombies at night.
 - Every later siege and horde night gets a tier harder.
 

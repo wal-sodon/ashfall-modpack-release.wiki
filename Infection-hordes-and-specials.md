@@ -31,4 +31,4 @@ Zombie hits can infect you: about 6% per hit, less with armour (each armour poin
 
 ---
 
-← [Bases and co-op](Bases-and-co-op) · [Reclaiming districts](Reclaiming-districts) →
+← [Survivors](Survivors) · [Reclaiming districts](Reclaiming-districts) →

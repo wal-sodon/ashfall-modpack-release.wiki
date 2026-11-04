@@ -17,7 +17,7 @@ Three cheap base defences, made from Scrap Metal and iron nuggets (recipes on [A
 | --- | --- |
 | **Rattle Box** | Right-click to wind it. For 30 seconds it rattles loud enough for zombies to hear it **32 blocks** away, then rings once. Use it to pull a crowd away from your base or onto spikes. 10 seconds to rewind. |
 | **Tripline Alarm** | Hang it on a wall. When a zombie comes into the 5×5 area in front of it, it rings a bell that only players hear: you, wherever you are, and anyone within 96 blocks. The action bar says which way and how far ("Alarm tripped to the north-east, 40 m"). It also gives a redstone signal while a zombie is there. Zombies don't hear it. |
-| **Spike Strip** | A thin bed of nails. Everything that walks over it slows down, and zombies take 2 damage a second. Players and pets are never hurt. Zombies still walk onto it. Each hit can wear it down, shown by missing nails and rust. Right-click with an iron nugget to repair it. Worn out, it breaks into Scrap Metal. |
+| **Spike Strip** | A thin bed of nails. Everything that walks over it slows down, and zombies take 2 damage a second. Players, pets and survivors are never hurt. Zombies still walk onto it. Each hit can wear it down, shown by missing nails and rust. Right-click with an iron nugget to repair it. Worn out, it breaks into Scrap Metal. |
 
 ## Dogs
 
@@ -62,4 +62,4 @@ A Small pack holds 30, a Standard 60 and a Heavy 120.
 
 ---
 
-← [Armour](Armour) · [Infection, hordes and specials](Infection-hordes-and-specials) →
+← [Armour](Armour) · [Survivors](Survivors) →

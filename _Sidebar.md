@@ -15,6 +15,7 @@
 - [Weapons and ammo](Weapons-and-ammo)
 - [Armour](Armour)
 - [Bases and co-op](Bases-and-co-op)
+- [Survivors](Survivors)
 
 **Threats**
 

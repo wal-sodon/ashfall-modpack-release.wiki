@@ -70,6 +70,7 @@ Every crafting and cooking recipe in the pack, generated from the mod's recipe f
 | --- | --- | --- |
 | <img src="images/reinforced_door.png" width="24" height="24" alt=""> **Reinforced Door** | <code>A&nbsp;A<br>P&nbsp;P<br>A&nbsp;A</code> | A Alloy Plate, P any planks |
 | **Shortwave Set** | <code>.&nbsp;W&nbsp;.<br>C&nbsp;E&nbsp;C<br>C&nbsp;B&nbsp;C</code> | W Wire Spool, C Copper Ingot, E Scrap Electronics, B Battery |
+| **Supply Locker** | <code>S&nbsp;S&nbsp;S<br>S&nbsp;C&nbsp;S<br>S&nbsp;I&nbsp;S</code> | S Scrap Metal, C Chest, I Iron Ingot |
 | **Copper Lantern** | <code>X&nbsp;X&nbsp;X<br>X&nbsp;E&nbsp;X<br>X&nbsp;X&nbsp;X</code> | E Scrap Electronics, X Copper Nugget |
 | **Lantern** | <code>X&nbsp;X&nbsp;X<br>X&nbsp;E&nbsp;X<br>X&nbsp;X&nbsp;X</code> | E Scrap Electronics, X Iron Nugget |
 | **Redstone Lamp** | <code>.&nbsp;R&nbsp;.<br>R&nbsp;E&nbsp;R<br>.&nbsp;G&nbsp;.</code> | E Scrap Electronics, G Glass, R Wire Spool |

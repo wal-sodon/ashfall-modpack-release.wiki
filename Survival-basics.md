@@ -123,7 +123,7 @@ Build a **Shortwave Set** (recipe on [Key recipes](Key-recipes)) and put it in y
 | --- | --- | --- |
 | **Supplies** | A chest of supplies on the ground floor of a pharmacy, grocery, shop, house or workshop | You open the chest |
 | **Nest** | A pack of zombies (7 to 15, more in harder districts) inside a school, office block, hotel or warehouse | Every one is dead. A reward chest then appears on the ground floor |
-| **Distress call** | A red Distress Beacon on the top floor of a hotel, office block or house. It's loud: zombies hear it 40 blocks away | You stay within 6 blocks of the beacon for **60 seconds** while zombies come up the stairs. It turns into a reward chest, and the caller leaves a note |
+| **Distress call** | A red Distress Beacon on the top floor of a hotel, office block or house. It's loud: zombies hear it 40 blocks away | You stay within 6 blocks of the beacon for **60 seconds** while zombies come up the stairs. It turns into a reward chest, and the caller leaves a note. From day 7 the caller often comes with you: see [Survivors](Survivors) |
 
 - **Rewards** are food, water, bandages and parts, plus Cell Packs and attachments for nests and distress calls. Jobs in Downtown, the Mission and the ridge pay more.
 - The **HUD line** under your objective and an aqua diamond on the Grid Map point to the job. The Field Radio shows its distance, direction and time left.
