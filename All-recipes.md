@@ -43,6 +43,12 @@ Every crafting and cooking recipe in the pack, generated from the mod's recipe f
 | <img src="images/rebar_spear.png" width="24" height="24" alt=""> **Rebar Spear** | <code>.&nbsp;.&nbsp;S<br>.&nbsp;S&nbsp;.<br>S&nbsp;T&nbsp;.</code> | S Scrap Metal, T Duct Tape |
 | <img src="images/scrap_machete.png" width="24" height="24" alt=""> **Scrap Machete** | <code>.&nbsp;.&nbsp;S<br>.&nbsp;S&nbsp;G<br>C&nbsp;.&nbsp;.</code> | S Scrap Metal, G Glass Shard, C Cloth |
 
+## Flamethrower
+
+| Result | Recipe | Ingredients |
+| --- | --- | --- |
+| <img src="images/flamethrower.png" width="24" height="24" alt=""> **Flamethrower** | <code>T&nbsp;S&nbsp;S<br>L&nbsp;W&nbsp;S<br>T&nbsp;.&nbsp;.</code> | T Duct Tape, S Scrap Metal, L Lighter Fluid, W Wire Spool |
+
 ## Armour
 
 | Result | Recipe | Ingredients |

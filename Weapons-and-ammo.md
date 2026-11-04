@@ -6,7 +6,7 @@ Recipes are on [All recipes](All-recipes). "Rare loot" means crash sites, bosses
 
 ![Radius in blocks for each shot or swing](images/blasters-1.png)
 
-*Radius in blocks for each shot or swing. Amber is quiet enough for sneaking; red carries far. A Dampener cuts a blaster's to 40%. \*Thrown: the noise is where it lands, not where you stand.*
+*Radius in blocks for each shot or swing. Amber is quiet enough for sneaking; red carries far. A Dampener cuts a blaster's to 40%. The Flamethrower is heard every half second while the trigger is held. \*Thrown: the noise is where it lands, not where you stand.*
 
 ## Blasters
 
@@ -21,6 +21,61 @@ Blasters use charge from a Cell Pack and build heat as they fire. Fill the heat 
 | <img src="images/arc_magnum.png" width="32" height="32" alt=""> | **Arc Blaster Magnum**<br>Magnum | ▰▰▰▰▰▱▱▱ 14 | ▰▱▱▱▱▱▱▱ 90 | ▰▰▰▰▰▰▰▱ 56 | Overheats after about 3 shots.<br>Small pack: 10 shots. | Police armory, Downtown reward, rare loot |
 | <img src="images/lancer_longrifle.png" width="32" height="32" alt=""> | **Lancer Blaster Rifle**<br>Rifle · 7× scope | ▰▰▰▰▰▰▰▰ 22 | ▰▱▱▱▱▱▱▱ 40 | ▰▰▰▰▰▰▰▰ 64 | Overheats after 2 shots.<br>Standard pack: 10 shots. | Police armory, Wreck hull, rare loot |
 | <img src="images/storm_repeater.png" width="32" height="32" alt=""> | **Storm Blaster Repeater**<br>Repeater · automatic | ▰▰▱▱▱▱▱▱ 6 | ▰▰▰▰▰▰▰▰ 600 | ▰▰▰▰▰▰▰▰ 64 | Overheats after 25 shots.<br>Heavy pack: 120 shots. | Police armory, Wreck hull, rare loot |
+
+## Stun mode
+
+The **Spark**, **Volt** and **Ion** blasters have a second fire mode. Press C while holding one to switch between Damage and Stun (the key is "Blaster Fire Mode" in Controls). The HUD shows a pale **STUN** tag next to the charge, and the tooltip shows the current mode.
+
+| Stun shot | Effect |
+| --- | --- |
+| Damage | None. The pale blue bolt holds the mob instead |
+| Cost | 3× the charge of a normal shot (Spark 3, Volt 4.5, Ion 9) and 1.5× the heat |
+| Noise | Silent: no shot sound, no impact, nothing zombies can hear. Overheating is still loud |
+| <img src="images/stunned.png" width="24" height="24" alt=""> Hold | 3 s for ordinary mobs, 1.5 s for special infected, half a second for bosses. A held mob can't move, attack, pick a target or sense anything |
+| Lockout | Once a stun wears off, that mob shrugs off stuns for 3 s, so one pistol can't hold a crowd forever |
+| Never stunned | Players, your dogs and survivors |
+
+<img src="images/stun-mode.jpg" width="427" alt="A zombie standing still in front of a Spark Blaster, the HUD reading 27/30 STUN">
+
+A Spark Blaster in stun mode just after one shot: 3 charge gone, the STUN tag after it, and a zombie held in place.
+
+## Flamethrower
+
+| | Weapon | Damage | Per minute | Heard at (blocks) | Notes | Get |
+|---|---|---|---|---|---|---|
+| <img src="images/flamethrower.png" width="32" height="32" alt=""> | **Flamethrower**<br>Cone of fire · very heavy | ▱▱▱▱▱▱▱▱ 1 | ▰▰▰▰▱▱▱▱ 300 | ▰▰▰▱▱▱▱▱ 24 | Hits every mob in the cone 5 times a second and sets them burning for 4 s. Tank: 16 s of fire. | Craft; fire stations, gas stations, Strongboxes |
+
+<img src="images/flamethrower-firing.jpg" width="427" alt="A cone of flames engulfing a zombie, the HUD showing Fuel 15.3 s">
+
+Under a second into a full tank. The fuel line under the HUD counts down in seconds.
+
+- **Use:** hold right-click. The flame reaches 6 blocks in a 25° cone and stops at walls. Every mob in it takes 1 damage 5 times a second (hurt cooldowns don't apply, so a whole crowd burns at once) and burns for 4 s. No knockback.
+- **Never burns blocks.** It places no fire. It does light unlit campfires and candles in the cone, but leaves torches alone.
+- **Fuel:** the tank holds 16 s of fire. Press R to pour in one <img src="images/lighter_fluid.png" width="24" height="24" alt=""> Lighter Fluid, most-used can first: half a second of fire per use left in the can, so a full 16-use can adds 8 s. A can that doesn't fit pours only what fits and keeps the rest. Refuelling takes a second. The fuel shows on the item bar and in the HUD.
+- **Recipe:** Duct Tape, Scrap Metal, a Wire Spool and a can of Lighter Fluid (see [All recipes](All-recipes)). The new flamethrower starts with the can's fuel.
+- **Found** flamethrowers are half full: fire stations, gas stations, and tier 3 to 5 Strongboxes.
+- **Noise and light:** heard from 24 blocks every half second while firing. At night or indoors the flame is also a bright light that zombies see.
+- It never hurts players, your dogs or survivors.
+
+## Weight and draw time
+
+The weapon in your main hand slows you down by its weight class; the rest of your hotbar weighs nothing. Firing an automatic slows you further on top. Bringing a blaster or the Flamethrower into your hand takes a moment before it can fire or reload (the hotbar shows the sweep and the HUD says READYING). Swapping straight from one gun to another adds 0.2 s to put the first away. Melee weapons are ready at once.
+
+| Weight | Speed | Weapons |
+| --- | ---: | --- |
+| Light | −3% | Spark, Volt, Arc Magnum, Crowbar, Scrap Machete |
+| Medium | −7% | Pipe Wrench, Nail Launcher, Pulse Carbine, Ion Rifle, Plasma Blade, Resonant Plasma Blade |
+| Heavy | −10% | Rebar Spear, Lancer |
+| Very heavy | −15% | Storm Repeater, Flamethrower |
+
+| Draw time | Weapons |
+| --- | --- |
+| 0.3 s | Spark, Volt, Arc Magnum |
+| 0.5 s | Pulse Carbine, Ion Rifle |
+| 0.7 s | Lancer |
+| 0.9 s | Storm Repeater, Flamethrower |
+
+Drawing never cuts short a reload or overheat that is already running.
 
 ## Cell Packs
 

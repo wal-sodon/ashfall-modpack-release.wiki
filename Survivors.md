@@ -54,7 +54,7 @@ A steel locker with 27 slots, like a chest. It can only be placed inside a Bunke
 
 ## Danger
 
-- **Zombies hunt survivors** the way they hunt you, but they go after a player first if they can see one. Special infected only hunt players.
+- **Zombies hunt survivors** the way they hunt you: a zombie goes for whoever is nearest, you or a survivor, so survivors following you can be bitten while you fight. Once it has picked someone it only switches if another target is clearly closer. Special infected only hunt players.
 - **Bites:** a zombie's hit can infect a survivor, with the same chance as for you. Their nameplate then says "bitten", and their leader is told. One in-game day later they turn into a zombie, still holding their weapon. A bitten survivor who dies of anything else also turns.
 - **Cure:** right-click a bitten survivor with **Antibiotics**. One dose cures them completely.
 - **No friendly fire:** nothing a player does can hurt a survivor: weapons, arrows, pets, explosions and Spike Strips all spare them. Survivors can't hurt each other either.
