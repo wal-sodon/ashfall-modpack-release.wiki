@@ -79,7 +79,7 @@ Some banks, police stations, offices, hotels, pharmacies and other high-value bu
 | Boss | Where | Notes |
 | --- | --- | --- |
 | **The Abomination** | Kiln & Co. foundry, River Arts | 300 HP, big leaps. Can get back up unless it dies burning, so finish it with real fire (not the Flamethrower's) |
-| **Patient Zero** | Sealed deep ward under the hospital | Unseals once Mission is reclaimed. Summons patients that infect at 20%. Bring antibiotics |
+| **Patient Zero** | Sealed deep ward under the hospital | Unseals once Mission is reclaimed; until then its iron doors can't be broken, by players or zombies. Summons patients that infect at 20%. Bring antibiotics |
 | **The Juggernaut** | Wreck hull, Beaucatcher ridge | 360 HP, 14 damage, immune to knockback. Use Lancer or Arc headshots and don't trade blows |
 
 ---
