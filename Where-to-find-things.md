@@ -15,6 +15,7 @@ Building type decides the loot. Containers refill with new rolls about a week af
 | **Backpacks** | Traveler's Backpacks can't be crafted, only found (see [Bags](Survival-basics#bags)): gyms, schools, hotels, stations, warehouses, police and fire stations ~2%, homes ~1%, the police armory, and Breach supply caches. Once you have one, the usual upgrades and themed versions still craft from it. The small **Satchel** (9 slots) is craftable and sometimes found in homes, shops and schools |
 | <img src="images/glass_shard.png" width="24" height="24" alt=""> **Glass** | Break windows for Glass Shards, or smelt sand from riverbanks |
 | Redstone | Offices, electronics stores, or mining deep underground. Only needed to power lamps now |
+| <img src="images/arc_charge.png" width="24" height="24" alt=""> **Arc Charges** | Craft them (2 at a time). Supply drops ~20%, Strongboxes tier 2 and up ~5%, police stations ~3% |
 
 ## Building types
 
@@ -69,7 +70,7 @@ Inside a factory: shelves of containers on a wide floor, with galleries above.
 Some banks, police stations, offices, hotels, pharmacies and other high-value buildings (about 2 in 5) hide a locked **Strongbox** on one floor. It holds better loot than the shelves around it, more so in harder districts: supplies, valuables, attachments, Cell Packs, and in the toughest districts a small chance of a rare blaster.
 
 - **The key:** one zombie in that building carries a **Building Key** and drops it when it dies. The key's tooltip says which building it opens ("Key: Bank at X, Z"). Right-click the box with the right key to open it quietly; the key is used up.
-- **The Crowbar:** no key? Hold right-click on the box with a Crowbar for 4 seconds to force it. It's loud (zombies hear it 24 blocks away) and costs 10 durability. The Crowbar is also a decent melee weapon (4.5 damage).
+- **The Crowbar:** no key? Hold right-click on the box with a Crowbar for 4 seconds to force it. It's loud (zombies hear it 48 blocks away) and costs 31 durability, so a new Crowbar forces about 8 boxes. The Crowbar is also a decent melee weapon (4.5 damage).
 - A locked Strongbox can't be broken, blown up, emptied by a hopper or broken by zombies. Once open it stays open, and you can mine it with a pickaxe and take it home as an 18-slot chest.
 - Each building gets one box, ever: it doesn't come back when the building refills.
 
@@ -77,7 +78,7 @@ Some banks, police stations, offices, hotels, pharmacies and other high-value bu
 
 | Boss | Where | Notes |
 | --- | --- | --- |
-| **The Abomination** | Kiln & Co. foundry, River Arts | 300 HP, big leaps. Can get back up unless it dies burning, so finish it with fire |
+| **The Abomination** | Kiln & Co. foundry, River Arts | 300 HP, big leaps. Can get back up unless it dies burning, so finish it with real fire (not the Flamethrower's) |
 | **Patient Zero** | Sealed deep ward under the hospital | Unseals once Mission is reclaimed. Summons patients that infect at 20%. Bring antibiotics |
 | **The Juggernaut** | Wreck hull, Beaucatcher ridge | 360 HP, 14 damage, immune to knockback. Use Lancer or Arc headshots and don't trade blows |
 

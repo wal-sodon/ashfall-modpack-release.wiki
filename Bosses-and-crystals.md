@@ -8,7 +8,7 @@
 
 ## How to beat them
 
-- **The Abomination:** keep moving and keep your distance. It can get back up after a "death" unless it dies burning, so finish it with fire.
+- **The Abomination:** keep moving and keep your distance. It can get back up after a "death" unless it dies burning, so finish it with fire. Flamethrower fire doesn't count: lead it through fire or lava or light it with Flint and Steel, and kill it before it goes out.
 - **Patient Zero:** its patients infect at 20%, so bring antibiotics and Hazmat armour. Kill the summons, or focus the boss hard.
 - **The Juggernaut:** use high damage per shot and headshots (Lancer, Arc). Never trade blows up close.
 

@@ -1,12 +1,12 @@
-Hardness is how long a block takes to mine (vanilla planks are 2, stone 1.5, iron blocks 5). Blast resistance is how well it survives explosions (planks 3, stone 6, obsidian 1200). **Fortified** blocks can't be broken by zombies; only bosses get through them.
+Hardness is how long a block takes to mine (vanilla planks are 2, stone 1.5, iron blocks 5). Blast resistance is how well it survives explosions (planks 3, stone 6, obsidian 1200). **Fortified** blocks can't be broken outright by zombies, only worn down (see [Wear and repair](Block-and-item-stats#wear-and-repair)); bosses break them outright.
 
 ## Blocks
 
 | Block | Hardness | Blast res. | Fortified | Light | What it does |
 | --- | ---: | ---: | --- | ---: | --- |
-| <img src="images/reinforced_planks.png" width="24" height="24" alt=""> **Reinforced Planks** | 4 | 9 | Yes | 0 | A full building block for walls zombies can't chew through. Crafted 4 at a time. |
+| <img src="images/reinforced_planks.png" width="24" height="24" alt=""> **Reinforced Planks** | 4 | 9 | Yes | 0 | A full building block for walls zombies can only wear down (120 points, then it becomes oak planks). Crafted 4 at a time. |
 | <img src="images/barricade_front.png" width="24" height="24" alt=""> **Barricade** | 3.5 | 8 | Yes | 0 | A thin plank-and-strap panel set across a door or window. Solid, so zombies can't squeeze past or climb over it. It faces the player who places it. |
-| <img src="images/reinforced_door.png" width="24" height="24" alt=""> **Reinforced Door** | 5 | 6 | Yes | 0 | An oak-and-alloy door that opens by hand, with metal sounds. Zombies can't break it, so it seals a doorway for good. Needs a pickaxe to drop. |
+| <img src="images/reinforced_door.png" width="24" height="24" alt=""> **Reinforced Door** | 5 | 6 | Yes | 0 | An oak-and-alloy door that opens by hand, with metal sounds. Zombies can only wear it down (180 points), so it holds a doorway for about 3 minutes against one zombie. Needs a pickaxe to drop. |
 | <img src="images/bunker_core_side.png" width="24" height="24" alt=""> **Bunker Core** | 5 | 1200 | Yes | 4 | Claims an 80×80-block base for you or your party. Nothing spawns inside, Field Chargers work, and you respawn here first. Can't be pushed by pistons. One per party. Stacks to 1. |
 | <img src="images/field_charger_front.png" width="24" height="24" alt=""> **Field Charger** | 3.5 | 6 | No | 7 while charging | 4 charge slots and 1 Energy Cell slot, with an internal buffer of 960. Charges 5 energy per second per slot: a Small pack in 6 s, Standard in 12 s, Heavy in 24 s. Only works inside a claim. Needs a pickaxe to drop. |
 | <img src="images/rapid_charger_front.png" width="24" height="24" alt=""> **Rapid Charger** | 3.5 | 6 | No | 9 while charging | The Field Charger at 3× speed: 15 energy per second per slot, so a Small pack in 2 s, Standard in 4 s, Heavy in 8 s. Same 4 slots, cell slot and claim rule. It uses cell energy no faster per pack charged. |
@@ -15,6 +15,26 @@ Hardness is how long a block takes to mine (vanilla planks are 2, stone 1.5, iro
 | <img src="images/substation_core_side.png" width="24" height="24" alt=""> **Substation Core** | Unbreakable | – | – | Rises with power | One per district. Socket 4 Grid Couplers, load 4 full Energy Cells, hold it for 5 minutes, then win the siege to reclaim the district. |
 
 Other fortified blocks: iron blocks, iron bars, iron doors and trapdoors, copper doors and trapdoors, obsidian and crying obsidian.
+
+## Wear and repair
+
+Each zombie hitting a fortified block adds about 1 wear point a second, and several zombies add up. Cracks show how worn a block is. With Jade installed, looking at a worn block shows "Worn 40%". When a block's points run out, it gives way:
+
+| Block | Points | One zombie | About 10 zombies on one spot | Gives way to | Repair with |
+| --- | ---: | --- | --- | --- | --- |
+| Barricade | 60 | 1 min | about 6 s | Breaks, drops 2 oak planks | Planks + Nails |
+| Reinforced Planks | 120 | 2 min | about 12 s | Oak planks | Planks + Nails |
+| Copper doors and trapdoors | 120 | 2 min | about 12 s | Breaks, drops 2 Scrap Metal | Scrap Metal |
+| Reinforced Door, iron door and trapdoor | 180 | 3 min | about 18 s | Breaks, drops 2 Scrap Metal | Scrap Metal |
+| Iron bars | 180 | 3 min | about 18 s | Cobblestone | Scrap Metal |
+| Iron block | 240 | 4 min | about 24 s | Cobblestone | Scrap Metal |
+| Obsidian, crying obsidian | 480 | 8 min | about 48 s | Cobblestone | Cobblestone |
+
+- **Repairing:** right-click a worn block while holding its repair material. Each use takes 40 wear off and uses one of each material (for wood, one plank and one Nails).
+- **Wear stays on the block.** Break a worn block and its item keeps the wear ("Worn 40%" in the tooltip, and it won't stack with unworn ones). Place it again and the wear comes back, on both halves of a door. A block pushed or pulled by a piston keeps its wear too. Breaking and re-placing is no free repair.
+- **Mechanics** repair worn blocks in their Bunker Core's claim, nearest to the core first, using materials from the Supply Lockers.
+- At dawn after a horde night, your Bunker Core tells you if any block in its claim is below half condition, and where the worst one is.
+- Zombies never wear or break anything in a safe zone. Strongboxes, Power Relays and Substation Cores stay unbreakable.
 
 ## Items
 

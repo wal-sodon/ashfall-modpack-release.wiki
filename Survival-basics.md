@@ -67,7 +67,7 @@ Six special infected join from day 5. Zombies get tougher slowly: new types, big
 ## Zombies break and build
 
 - Zombies break blocks to reach you and pillar up with blocks of their own.
-- **Fortified** blocks stop them: Reinforced Planks, Barricades, Reinforced Doors, iron blocks, iron bars, iron and copper doors and trapdoors, obsidian and the Bunker Core. Only bosses break these.
+- **Fortified** blocks slow them down: Reinforced Planks, Barricades, Reinforced Doors, iron blocks, iron bars, iron and copper doors and trapdoors, and obsidian. Zombies can't break these outright. Their hits **wear them down** until the block gives way to a weaker one, which they then break as usual (see [Wear and repair](Block-and-item-stats#wear-and-repair)). Bosses break fortified blocks outright. The Bunker Core never wears.
 - Broken blocks grow back after about 1.5 in-game days. Blocks zombies place vanish after 5 minutes.
 
 ## Bags
@@ -112,7 +112,7 @@ Opening containers makes noise, so a backpack hunt through a big building can pu
 
 - Every 2 or 3 days, in the morning, chat announces a **supply drop** near one of 12 set points across the four districts. A green bar counts down **10 minutes**.
 - The crate lands when you get within about 100 blocks: loudly, with **6 to 10 zombies** around it. Smoke rises from it.
-- Inside: a charged Cell Pack or Energy Cell, food, water, bandages, parts, and sometimes antibiotics, an attachment or a Grid Coupler.
+- Inside: a charged Cell Pack or Energy Cell, food, water, bandages, parts, Arc Charges, and sometimes antibiotics, an attachment or a Grid Coupler.
 - **Miss the deadline and it's lost.** The Field Radio shows the distance, direction and time left.
 
 ## Radio jobs
@@ -147,7 +147,7 @@ Craft a **Spray Can** (2 Scrap Metal and any dye, 32 sprays) and mark walls for 
 
 ## Quiet weapons
 
-Guns are loud, but melee makes no noise at all. The scrap melee weapons, the Nail Launcher and the Bottle Lure are on [Weapons and ammo](Weapons-and-ammo#quiet-weapons).
+Guns are loud, but melee makes no noise at all. The scrap melee weapons, the Nail Launcher, the Bottle Lure and the Arc Charge are on [Weapons and ammo](Weapons-and-ammo#quiet-weapons).
 
 ## Sleeping
 

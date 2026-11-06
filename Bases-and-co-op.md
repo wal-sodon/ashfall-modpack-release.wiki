@@ -5,7 +5,7 @@ Anyone can open its doors, chests and barrels, use its furnaces and beds, read b
 ## Your Bunker Core
 
 - Placing it claims an 80×80-block area for you or your party. Nothing spawns inside, and Field Chargers work.
-- Horde waves can still break plain blocks inside the claim. Build with fortified blocks: Reinforced Planks, barricades, Reinforced Doors, iron blocks, iron bars, and iron or copper doors and trapdoors.
+- Horde waves can still break plain blocks inside the claim. Build with fortified blocks: Reinforced Planks, barricades, Reinforced Doors, iron blocks, iron bars, and iron or copper doors and trapdoors. They wear down under attack, so repair them after a horde night (see [Wear and repair](Block-and-item-stats#wear-and-repair)).
 - You respawn at your core first, then your bed, then the nearest safe zone. After respawning you get 10 seconds of protection, which ends when you attack.
 - Right-click the core with an empty hand to open the **transit network** (below).
 
@@ -28,6 +28,7 @@ Three cheap base defences, made from Scrap Metal and iron nuggets (recipes on [A
 - **Silent:** dogs never make noise that draws zombies.
 - **Fast travel:** your tamed dogs within 10 blocks come along, unless they're sitting, leashed or riding something.
 - **No friendly fire:** Nothing you or your friends do can hurt a pet: weapons, explosions and traps all spare it. Zombies can still kill it.
+- **Friendly fire switch:** the host can turn on the **Friendly fire** game rule (a button in the world's Game Rules screen, or `/gamerule ashfall:friendly_fire true`). With it on, players and their weapons can hurt pets, the Flamethrower burns other players, and Arc Charges stun pets. Survivors stay protected either way. It is off by default.
 
 ## Fast travel: the transit network
 

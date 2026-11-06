@@ -1,4 +1,4 @@
-Every weapon is shown the same way, on the same scales, so you can compare any two. **Damage** is per hit (the Lancer's 22 fills the bar). **Per minute** is shots or swings (the Storm's 600 fills it). **Heard at** is how far away zombies hear it, in blocks (64 fills it): amber is quiet enough for sneaking, red carries far. For scale, an iron sword does 6 damage at 96 swings a minute.
+Every weapon is shown the same way, on the same scales, so you can compare any two. **Damage** is per hit (the Lancer's 28 fills the bar). **Per minute** is shots or swings (the Storm's 600 fills it). **Heard at** is how far away zombies hear it, in blocks (64 fills it): amber is quiet enough for sneaking, red carries far. For scale, an iron sword does 6 damage at 96 swings a minute.
 
 Recipes are on [All recipes](All-recipes). "Rare loot" means crash sites, bosses and the Mission reward.
 
@@ -10,7 +10,7 @@ Recipes are on [All recipes](All-recipes). "Rare loot" means crash sites, bosses
 
 ## Blasters
 
-Blasters use charge from a Cell Pack and build heat as they fire. Fill the heat bar and the blaster locks up for a few seconds with a loud hiss. Headshots deal 1.75× damage. Hover a blaster in game for its live stats.
+Blasters use charge from a Cell Pack and build heat as they fire. Fill the heat bar and the blaster locks up for a few seconds with a loud hiss. Headshots deal 1.75× damage. Hover a blaster in game for its live stats. Blasters and the Flamethrower only work from your main hand: in the off hand they don't fire, reload or scope.
 
 | | Weapon | Damage | Per minute | Heard at (blocks) | Notes | Get |
 |---|---|---|---|---|---|---|
@@ -19,7 +19,7 @@ Blasters use charge from a Cell Pack and build heat as they fire. Fill the heat 
 | <img src="images/pulse_carbine.png" width="32" height="32" alt=""> | **Pulse Blaster Carbine**<br>Carbine · automatic | ▰▰▰▱▱▱▱▱ 7 | ▰▰▰▰▱▱▱▱ 300 | ▰▰▰▰▰▱▱▱ 40 | Overheats after about 11 shots.<br>Standard pack: 30 shots. | Craft (needs a Focusing Lens); Downtown reward |
 | <img src="images/ion_rifle.png" width="32" height="32" alt=""> | **Ion Blaster Rifle**<br>Rifle | ▰▰▰▱▱▱▱▱ 9 | ▰▰▰▱▱▱▱▱ 200 | ▰▰▰▰▰▰▱▱ 48 | Overheats after about 7 shots.<br>Standard pack: 20 shots. | Police armory, River Arts reward, rare loot |
 | <img src="images/arc_magnum.png" width="32" height="32" alt=""> | **Arc Blaster Magnum**<br>Magnum | ▰▰▰▰▰▱▱▱ 14 | ▰▱▱▱▱▱▱▱ 90 | ▰▰▰▰▰▰▰▱ 56 | Overheats after about 3 shots.<br>Small pack: 10 shots. | Police armory, Downtown reward, rare loot |
-| <img src="images/lancer_longrifle.png" width="32" height="32" alt=""> | **Lancer Blaster Rifle**<br>Rifle · 7× scope | ▰▰▰▰▰▰▰▰ 22 | ▰▱▱▱▱▱▱▱ 40 | ▰▰▰▰▰▰▰▰ 64 | Overheats after 2 shots.<br>Standard pack: 10 shots. | Police armory, Wreck hull, rare loot |
+| <img src="images/lancer_longrifle.png" width="32" height="32" alt=""> | **Lancer Blaster Rifle**<br>Rifle · 7× scope | ▰▰▰▰▰▰▰▰▰▰ 28 | ▰▱▱▱▱▱▱▱ 40 | ▰▰▰▰▰▰▰▰ 64 | Overheats after 2 shots.<br>Standard pack: 10 shots. | Police armory, Wreck hull, rare loot |
 | <img src="images/storm_repeater.png" width="32" height="32" alt=""> | **Storm Blaster Repeater**<br>Repeater · automatic | ▰▰▱▱▱▱▱▱ 6 | ▰▰▰▰▰▰▰▰ 600 | ▰▰▰▰▰▰▰▰ 64 | Overheats after 25 shots.<br>Heavy pack: 120 shots. | Police armory, Wreck hull, rare loot |
 
 ## Stun mode
@@ -35,6 +35,8 @@ The **Spark**, **Volt** and **Ion** blasters have a second fire mode. Press C wh
 | Lockout | Once a stun wears off, that mob shrugs off stuns for 3 s, so one pistol can't hold a crowd forever |
 | Never stunned | Players, your dogs and survivors |
 
+The thrown [Arc Charge](Weapons-and-ammo#using-an-arc-charge) applies the same stun to everything within 5 blocks, with the same holds and lockout, but it is loud.
+
 <img src="images/stun-mode.jpg" width="427" alt="A zombie standing still in front of a Spark Blaster, the HUD reading 27/30 STUN">
 
 A Spark Blaster in stun mode just after one shot: 3 charge gone, the STUN tag after it, and a zombie held in place.
@@ -43,7 +45,7 @@ A Spark Blaster in stun mode just after one shot: 3 charge gone, the STUN tag af
 
 | | Weapon | Damage | Per minute | Heard at (blocks) | Notes | Get |
 |---|---|---|---|---|---|---|
-| <img src="images/flamethrower.png" width="32" height="32" alt=""> | **Flamethrower**<br>Cone of fire · very heavy | ▱▱▱▱▱▱▱▱ 1 | ▰▰▰▰▱▱▱▱ 300 | ▰▰▰▱▱▱▱▱ 24 | Hits every mob in the cone 5 times a second and sets them burning for 4 s. Tank: 16 s of fire. | Craft; fire stations, gas stations, Strongboxes |
+| <img src="images/flamethrower.png" width="32" height="32" alt=""> | **Flamethrower**<br>Cone of fire · very heavy | ▱▱▱▱▱▱▱▱ 1 | ▰▰▰▰▱▱▱▱ 300 | ▰▰▰▰▰▱▱▱ 40 | Hits every mob in the cone 5 times a second and sets them burning for 4 s. Tank: 16 s of fire. | Craft; fire stations, gas stations, Strongboxes |
 
 <img src="images/flamethrower-firing.jpg" width="427" alt="A cone of flames engulfing a zombie, the HUD showing Fuel 15.3 s">
 
@@ -52,10 +54,11 @@ Under a second into a full tank. The fuel line under the HUD counts down in seco
 - **Use:** hold right-click. The flame reaches 6 blocks in a 25° cone and stops at walls. Every mob in it takes 1 damage 5 times a second (hurt cooldowns don't apply, so a whole crowd burns at once) and burns for 4 s. No knockback.
 - **Never burns blocks.** It places no fire. It does light unlit campfires and candles in the cone, but leaves torches alone.
 - **Fuel:** the tank holds 16 s of fire. Press R to pour in one <img src="images/lighter_fluid.png" width="24" height="24" alt=""> Lighter Fluid, most-used can first: half a second of fire per use left in the can, so a full 16-use can adds 8 s. A can that doesn't fit pours only what fits and keeps the rest. Refuelling takes a second. The fuel shows on the item bar and in the HUD.
-- **Recipe:** Duct Tape, Scrap Metal, a Wire Spool and a can of Lighter Fluid (see [All recipes](All-recipes)). The new flamethrower starts with the can's fuel.
+- **Recipe:** Duct Tape, Scrap Metal, a Wire Spool, Weapon Parts and a can of Lighter Fluid (see [All recipes](All-recipes)). The new flamethrower starts with the can's fuel.
 - **Found** flamethrowers are half full: fire stations, gas stations, and tier 3 to 5 Strongboxes.
-- **Noise and light:** heard from 24 blocks every half second while firing. At night or indoors the flame is also a bright light that zombies see.
+- **Noise and light:** heard from 40 blocks every half second while firing. At night or indoors the flame is also a bright light that zombies see.
 - It never hurts players, your dogs or survivors.
+- Its burn doesn't stop a Mutant Zombie (the Abomination) getting back up: that takes real fire, such as lava, a fire block or Flint and Steel.
 
 ## Weight and draw time
 
@@ -102,12 +105,20 @@ Melee makes no noise at all, so these scrap weapons are for sneaking: clearing a
 | <img src="images/rebar_spear.png" width="32" height="32" alt=""> | **Rebar Spear**<br>Long reach · spear moves | ▰▰▱▱▱▱▱▱ 6 | ▰▱▱▱▱▱▱▱ 72 | silent | Hit through a gap or over a barricade before they reach you. 220 uses. Repair with Scrap Metal. | Craft |
 | <img src="images/nail_launcher.png" width="32" height="32" alt=""> | **Nail Launcher**<br>Quiet ranged | ▰▰▱▱▱▱▱▱ 5 | ▰▱▱▱▱▱▱▱ 100 | ▰▱▱▱▱▱▱▱ 6 | Uses one Nail from your inventory per shot; 1 Scrap Metal makes 8. Breaks after 400 shots. | Craft; Nails also in workshops |
 | <img src="images/bottle_lure.png" width="32" height="32" alt=""> | **Bottle Lure**<br>Thrown distraction | – | – | ▰▰▰▰▱▱▱▱ 32* | Shatters loudly where it lands, so zombies go there instead of to you. Stacks to 16. | Craft (a glass bottle and Scrap Metal) |
+| <img src="images/arc_charge.png" width="32" height="32" alt=""> | **Arc Charge**<br>Thrown stun grenade | – | – | ▰▰▰▰▱▱▱▱ 32* | Sticks where it lands and goes off 1 s later, stunning every zombie within 5 blocks that it can see. Stacks to 8. | Craft (2 per Battery, Scrap Electronics and Duct Tape); police stations, supply drops, Strongboxes |
 
 ### Using a Bottle Lure
 
 ![Throw it past the zombies you want to move](images/blasters-2.png)
 
 *Throw it past the zombies you want to move. Everything within 32 blocks of where it breaks walks to the spot, then you slip by or line up quiet hits.*
+
+### Using an Arc Charge
+
+- **Throw:** right-click, like a Bottle Lure (half a second between throws). It sticks to the wall, floor or zombie it hits and crackles with sparks for 1 s.
+- **Burst:** a flash and a loud zap. Every hostile mob within **5 blocks** with a clear line to the charge is [stunned](Weapons-and-ammo#stun-mode): 3 s for ordinary zombies, 1.5 s for special infected, half a second for bosses. Walls and closed doors block it.
+- **Same rules as stun mode:** a mob that was just stunned shrugs it off for 3 s. No damage, no knockback, and players, your dogs and survivors are never stunned.
+- **Loud:** the bang is heard 32 blocks away, so anything outside the 5 blocks comes running. Use it to break contact or hold a doorway, not to sneak.
 
 ## Plasma Blades
 
