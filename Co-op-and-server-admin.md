@@ -13,7 +13,7 @@
 - The host's game is the server, so give it 6–8 GB and don't let the host's computer sleep.
 - **Parties** (`/openpac-parties`) share one Bunker Core and claim, and a party's online members join its ending vote.
 - A downed player has about 45 s to be revived with a friend's right-click.
-- Simple Voice Chat is included. Over e4mc voice may not connect; a dedicated server is the reliable route.
+- There's no voice chat in the pack. Talk on whatever your group already uses.
 
 ## How the game scales with players
 

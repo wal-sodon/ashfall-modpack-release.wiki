@@ -8,7 +8,7 @@ Zombie hits can infect you: about 6% per hit, less with armour (each armour poin
 | 2 | 5 min | Hunger and thirst drain faster |
 | 3 | 12 min | Slowness, Weakness, nausea |
 | 4 | 20 min | Worse slowness and weakness, Mining Fatigue |
-| Death | 28 min | You die, and rise as a zombie carrying your gear |
+| Death | 28 min | You die like any other death: your gear drops where you fell |
 
 - **Bandage:** hold use like eating (1.6 s; letting go early wastes nothing but does nothing). Heals 1.5 hearts and pauses the infection for 60 s.
 - **Antibiotics:** cure at stage 1. Later, each dose knocks it back one stage, so stage 4 needs four doses.

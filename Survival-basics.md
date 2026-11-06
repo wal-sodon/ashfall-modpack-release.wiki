@@ -26,7 +26,8 @@ A Dampener on a blaster cuts its noise to 40%.
 
 ## Light burns out
 
-- **Torches** last 12 minutes. Relight a burnt-out torch with Matches (8 uses) or <img src="images/lighter_fluid.png" width="24" height="24" alt=""> **Lighter Fluid** (16 uses). Both also light campfires, and Lighter Fluid still works as furnace fuel.
+- **Torches** you place last about 12 minutes, then go dark: a burnt-out torch is a charred stick with no light, so zombies see nothing either. Torches that came with the world never burn out, and nor do soul torches, copper torches or the one in your hand.
+- **Relight** a burnt-out torch with Matches (8 uses), <img src="images/lighter_fluid.png" width="24" height="24" alt=""> **Lighter Fluid** (16 uses) or flint and steel: one use, another 12 minutes. Both salvage starters also light campfires, and Lighter Fluid still works as furnace fuel. Break a burnt-out torch for a stick.
 - **Campfires** last about 5 minutes, or 10 with extra fuel. Rain puts them out.
 - **Electric lights last forever:** lanterns and redstone lamps, crafted with Scrap Electronics. Use them in your base.
 
