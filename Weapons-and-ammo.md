@@ -2,6 +2,8 @@ Every weapon is shown the same way, on the same scales, so you can compare any t
 
 Recipes are on [All recipes](All-recipes). "Rare loot" means crash sites, bosses and the Mission reward.
 
+**Polished Arms (optional look):** the pack includes a resource pack, **Ashfall Polished Arms**, that repaints every blaster, both Plasma Blades, the Flamethrower and the Arc Charge as dark machined gunmetal at twice the texture detail, with knurled rubber grips and no rust or tape. Shapes, glow colours and stats are unchanged. Turn it on in **Options → Resource Packs**; it is off by default.
+
 ## How far zombies hear it
 
 ![Radius in blocks for each shot or swing](images/blasters-1.png)
