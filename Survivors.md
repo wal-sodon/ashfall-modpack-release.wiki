@@ -23,7 +23,7 @@ You can also type the orders: `/survivor <id> follow|stay|home|settle|role <job>
 ## Jobs
 
 - **Settler** (the default): has no job and runs away from zombies.
-- **Guard:** fights zombies within 16 blocks of where they stand, and holds their ground rather than chasing a horde. To give a guard a melee weapon, sneak and right-click them with it. Sneak and right-click with an empty hand to take it back. A guard hits as hard as you would with the same weapon, but swings once a second, so with a sword they do about 60% of your damage. Guards have 30 health instead of 20 while on the job (back to 20 when they leave it). The weapon wears down as they use it. Guards won't take blasters: they only swing.
+- **Guard:** fights zombies within 16 blocks of where they stand, and holds their ground rather than chasing a horde. To give a guard a melee weapon, sneak and right-click them with it (scrap weapons, swords or axes; guards turn down blasters and Plasma Blades). Sneak and right-click with an empty hand to take it back. A guard hits as hard as you would with the same weapon, but swings once a second, so with a sword they do about 60% of your damage. Guards have 30 health instead of 20 while on the job (back to 20 when they leave it). The weapon wears down as they use it. Guards won't take blasters: they only swing.
 
 The next three are **base jobs**. They only work while the survivor lives at home (settled, and sent [Home]). Everything they use comes from the [Supply Lockers](Survivors#supply-locker) inside their own Bunker Core's area, and everything they bring back goes into those lockers. If the core is broken they lose their home and go back to being a Settler. Talk to them to hear how their work stands, for example "Out of bandages".
 
