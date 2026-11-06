@@ -22,17 +22,17 @@ Each zombie hitting a fortified block adds about 1 wear point a second, and seve
 
 | Block | Points | One zombie | About 10 zombies on one spot | Gives way to | Repair with |
 | --- | ---: | --- | --- | --- | --- |
-| Barricade | 60 | 1 min | about 6 s | Breaks, drops 2 oak planks | Planks + Nails |
-| Reinforced Planks | 120 | 2 min | about 12 s | Oak planks | Planks + Nails |
+| Barricade | 60 | 1 min | about 6 s | Breaks, drops 2 oak planks | Plank + 2 Nails |
+| Reinforced Planks | 120 | 2 min | about 12 s | Oak planks | Plank + 2 Nails |
 | Copper doors and trapdoors | 120 | 2 min | about 12 s | Breaks, drops 2 Scrap Metal | Scrap Metal |
-| Reinforced Door, iron door and trapdoor | 180 | 3 min | about 18 s | Breaks, drops 2 Scrap Metal | Scrap Metal |
+| Reinforced Door, iron door and trapdoor | 180 | 3 min | about 18 s | Breaks, drops nothing | Scrap Metal |
 | Iron bars | 180 | 3 min | about 18 s | Cobblestone | Scrap Metal |
 | Iron block | 240 | 4 min | about 24 s | Cobblestone | Scrap Metal |
-| Obsidian, crying obsidian | 480 | 8 min | about 48 s | Cobblestone | Cobblestone |
+| Obsidian, crying obsidian | 480 | 8 min | about 48 s | Cobblestone | Scrap Metal |
 
-- **Repairing:** right-click a worn block while holding its repair material. Each use takes 40 wear off and uses one of each material (for wood, one plank and one Nails).
+- **Repairing:** right-click a worn block while holding its repair material. Each use takes 45 wear off and uses one set of materials (for wood, one plank and 2 Nails; for metal and obsidian, one Scrap Metal). After a repair the material in your hand needs 1 second before it repairs again. A full repair of a Reinforced Door costs 4 Scrap Metal, the same as a new door.
 - **Wear stays on the block.** Break a worn block and its item keeps the wear ("Worn 40%" in the tooltip, and it won't stack with unworn ones). Place it again and the wear comes back, on both halves of a door. A block pushed or pulled by a piston keeps its wear too. Breaking and re-placing is no free repair.
-- **Mechanics** repair worn blocks in their Bunker Core's claim, nearest to the core first, using materials from the Supply Lockers.
+- **Mechanics** repair worn blocks in their Bunker Core's claim, nearest to the core first, using materials from the Supply Lockers: one set (45 wear) every 30 seconds, so they slow a wall's fall during a horde but can't hold it forever.
 - At dawn after a horde night, your Bunker Core tells you if any block in its claim is below half condition, and where the worst one is.
 - Zombies never wear or break anything in a safe zone. Strongboxes, Power Relays and Substation Cores stay unbreakable.
 

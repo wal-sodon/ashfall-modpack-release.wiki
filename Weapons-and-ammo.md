@@ -1,4 +1,4 @@
-Every weapon is shown the same way, on the same scales, so you can compare any two. **Damage** is per hit (the Lancer's 28 fills the bar). **Per minute** is shots or swings (the Storm's 600 fills it). **Heard at** is how far away zombies hear it, in blocks (64 fills it): amber is quiet enough for sneaking, red carries far. For scale, an iron sword does 6 damage at 96 swings a minute.
+Every weapon is shown the same way, on the same scales, so you can compare any two. **Damage** is per hit (the Lancer's 28 fills the bar). **Per minute** is shots or swings (600 a minute fills it). **Heard at** is how far away zombies hear it, in blocks (64 fills it): amber is quiet enough for sneaking, red carries far. For scale, an iron sword does 6 damage at 96 swings a minute.
 
 Recipes are on [All recipes](All-recipes). "Rare loot" means crash sites, bosses and the Mission reward.
 
@@ -22,7 +22,7 @@ Blasters use charge from a Cell Pack and build heat as they fire. Fill the heat 
 | <img src="images/ion_rifle.png" width="32" height="32" alt=""> | **Ion Blaster Rifle**<br>Rifle | ▰▰▰▱▱▱▱▱ 9 | ▰▰▰▱▱▱▱▱ 200 | ▰▰▰▰▰▰▱▱ 48 | Overheats after about 7 shots.<br>Standard pack: 20 shots. | Police armory, River Arts reward, rare loot |
 | <img src="images/arc_magnum.png" width="32" height="32" alt=""> | **Arc Blaster Magnum**<br>Magnum | ▰▰▰▰▰▱▱▱ 14 | ▰▱▱▱▱▱▱▱ 90 | ▰▰▰▰▰▰▰▱ 56 | Overheats after about 3 shots.<br>Small pack: 10 shots. | Police armory, Downtown reward, rare loot |
 | <img src="images/lancer_longrifle.png" width="32" height="32" alt=""> | **Lancer Blaster Rifle**<br>Rifle · 7× scope | ▰▰▰▰▰▰▰▰▰▰ 28 | ▰▱▱▱▱▱▱▱ 40 | ▰▰▰▰▰▰▰▰ 64 | Overheats after 2 shots.<br>Standard pack: 10 shots. | Police armory, Wreck hull, rare loot |
-| <img src="images/storm_repeater.png" width="32" height="32" alt=""> | **Storm Blaster Repeater**<br>Repeater · automatic | ▰▰▱▱▱▱▱▱ 6 | ▰▰▰▰▰▰▰▰ 600 | ▰▰▰▰▰▰▰▰ 64 | Overheats after 25 shots.<br>Heavy pack: 120 shots. | Police armory, Wreck hull, rare loot |
+| <img src="images/storm_repeater.png" width="32" height="32" alt=""> | **Storm Blaster Repeater**<br>Repeater · automatic | ▰▰▱▱▱▱▱▱ 6 | ▰▰▰▰▰▱▱▱ 400 | ▰▰▰▰▰▰▰▰ 64 | Overheats after about 14 shots.<br>Heavy pack: 60 shots. | Police armory, Wreck hull, rare loot |
 
 ## Stun mode
 
@@ -88,7 +88,7 @@ Drawing never cuts short a reload or overheat that is already running.
 | --- | ---: | --- |
 | <img src="images/cell_pack_small.png" width="24" height="24" alt=""> Small | 30 | Spark 30 · Volt 20 · Arc 10 |
 | <img src="images/cell_pack_standard.png" width="24" height="24" alt=""> Standard | 60 | Pulse 30 · Ion 20 · Lancer 10 |
-| <img src="images/cell_pack_heavy.png" width="24" height="24" alt=""> Heavy | 120 | Storm 120 |
+| <img src="images/cell_pack_heavy.png" width="24" height="24" alt=""> Heavy | 120 | Storm 60 |
 
 - **Packs never wear out.** Crafted packs come out empty, so recharge them as often as you like.
 - **Field Charger:** slow, runs on Energy Cells, and only works inside a claim (the safehouse or your Bunker).
@@ -102,7 +102,7 @@ Melee makes no noise at all, so these scrap weapons are for sneaking: clearing a
 
 | | Weapon | Damage | Per minute | Heard at (blocks) | Notes | Get |
 |---|---|---|---|---|---|---|
-| <img src="images/pipe_wrench.png" width="32" height="32" alt=""> | **Pipe Wrench**<br>Slow and heavy · mace moves | ▰▰▰▱▱▱▱▱ 7 | ▰▱▱▱▱▱▱▱ 60 | silent | Hits the hardest of the scrap weapons. 300 uses; repair with Scrap Metal in an anvil. | Craft; sometimes found worn in workshops |
+| <img src="images/pipe_wrench.png" width="32" height="32" alt=""> | **Pipe Wrench**<br>Slow and heavy · mace moves | ▰▰▰▱▱▱▱▱ 7 | ▰▱▱▱▱▱▱▱ 84 | silent | Hits the hardest of the scrap weapons, so armour takes the least off each hit, though the faster Machete still kills a Brute a little sooner. 300 uses; repair with Scrap Metal in an anvil. | Craft; sometimes found worn in workshops |
 | <img src="images/scrap_machete.png" width="32" height="32" alt=""> | **Scrap Machete**<br>Fast · sword moves | ▰▰▱▱▱▱▱▱ 5.5 | ▰▰▱▱▱▱▱▱ 120 | silent | The quickest swings, but only 150 uses. Repair with Scrap Metal. | Craft |
 | <img src="images/rebar_spear.png" width="32" height="32" alt=""> | **Rebar Spear**<br>Long reach · spear moves | ▰▰▱▱▱▱▱▱ 6 | ▰▱▱▱▱▱▱▱ 72 | silent | Hit through a gap or over a barricade before they reach you. 220 uses. Repair with Scrap Metal. | Craft |
 | <img src="images/nail_launcher.png" width="32" height="32" alt=""> | **Nail Launcher**<br>Quiet ranged | ▰▰▱▱▱▱▱▱ 5 | ▰▱▱▱▱▱▱▱ 100 | ▰▱▱▱▱▱▱▱ 6 | Uses one Nail from your inventory per shot; 1 Scrap Metal makes 8. Breaks after 400 shots. | Craft; Nails also in workshops |

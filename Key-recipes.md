@@ -24,7 +24,7 @@ Key: S Scrap Metal, E Scrap Electronics, T Duct Tape, A Alloy Plate, W Wire Spoo
 | <img src="images/cell_pack_small.png" width="24" height="24" alt=""> **Small Cell Pack** | <code>W&nbsp;W&nbsp;W<br>.&nbsp;E&nbsp;.</code> | 3 W, 1 E |
 | <img src="images/cell_pack_standard.png" width="24" height="24" alt=""> Standard Cell Pack | <code>W&nbsp;W&nbsp;W<br>A&nbsp;E&nbsp;W<br>.&nbsp;W&nbsp;.</code> | 5 W, 1 A, 1 E |
 | <img src="images/cell_pack_heavy.png" width="24" height="24" alt=""> Heavy Cell Pack | <code>W&nbsp;W&nbsp;W<br>E&nbsp;A&nbsp;E<br>W&nbsp;W&nbsp;W</code> | 6 W, 2 E, 1 A |
-| <img src="images/energy_cell.png" width="24" height="24" alt=""> **Energy Cell** | <code>W&nbsp;W&nbsp;W<br>W&nbsp;B&nbsp;W<br>W&nbsp;W&nbsp;W</code> | 8 W, 1 B |
+| <img src="images/energy_cell.png" width="24" height="24" alt=""> **Energy Cell** | <code>.&nbsp;W&nbsp;.<br>W&nbsp;B&nbsp;W<br>.&nbsp;W&nbsp;.</code> | 4 W, 1 B |
 | <img src="images/field_charger_front.png" width="24" height="24" alt=""> **Field Charger** | <code>A&nbsp;W&nbsp;A<br>E&nbsp;W&nbsp;B<br>A&nbsp;W&nbsp;A</code> | 4 A, 3 W, 1 E, 1 B |
 | <img src="images/rapid_charger_front.png" width="24" height="24" alt=""> **Rapid Charger** | <code>A&nbsp;E&nbsp;A<br>W&nbsp;F&nbsp;W<br>A&nbsp;E&nbsp;A</code> | 4 A, 2 E, 2 W, 1 Field Charger (F). Charges 3× as fast |
 | <img src="images/grid_coupler.png" width="24" height="24" alt=""> Grid Coupler | – | 2 W, 1 E, 1 P, 1 B, 1 S. Check REI or the recipe book for the layout |

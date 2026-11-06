@@ -24,7 +24,7 @@ Every crafting and cooking recipe in the pack, generated from the mod's recipe f
 | <img src="images/cell_pack_heavy.png" width="24" height="24" alt=""> **Heavy Cell Pack** | <code>C&nbsp;R&nbsp;C<br>E&nbsp;I&nbsp;E<br>C&nbsp;R&nbsp;C</code> | C Wire Spool, R Wire Spool, E Scrap Electronics, I Alloy Plate |
 | <img src="images/cell_pack_small.png" width="24" height="24" alt=""> **Small Cell Pack** | <code>C&nbsp;R&nbsp;C<br>.&nbsp;E&nbsp;.</code> | C Wire Spool, R Wire Spool, E Scrap Electronics |
 | <img src="images/cell_pack_standard.png" width="24" height="24" alt=""> **Standard Cell Pack** | <code>C&nbsp;R&nbsp;C<br>I&nbsp;E&nbsp;C<br>.&nbsp;R&nbsp;.</code> | C Wire Spool, R Wire Spool, E Scrap Electronics, I Alloy Plate |
-| <img src="images/energy_cell.png" width="24" height="24" alt=""> **Energy Cell** | <code>C&nbsp;R&nbsp;C<br>C&nbsp;B&nbsp;C<br>C&nbsp;R&nbsp;C</code> | B Battery, C Wire Spool, R Wire Spool |
+| <img src="images/energy_cell.png" width="24" height="24" alt=""> **Energy Cell** | <code>.&nbsp;C&nbsp;.<br>C&nbsp;B&nbsp;C<br>.&nbsp;C&nbsp;.</code> | B Battery, C Wire Spool |
 | **Field Charger** | <code>I&nbsp;C&nbsp;I<br>E&nbsp;R&nbsp;B<br>I&nbsp;C&nbsp;I</code> | B Battery, C Wire Spool, E Scrap Electronics, I Alloy Plate, R Wire Spool |
 | <img src="images/pulse_carbine.png" width="24" height="24" alt=""> **Pulse Blaster Carbine** | <code>L&nbsp;W&nbsp;W<br>I&nbsp;E&nbsp;I<br>T&nbsp;.&nbsp;.</code> | L Focusing Lens, W Weapon Parts, I Alloy Plate, E Scrap Electronics, T Duct Tape |
 | **Rapid Charger** | <code>A&nbsp;E&nbsp;A<br>W&nbsp;F&nbsp;W<br>A&nbsp;E&nbsp;A</code> | A Alloy Plate, E Scrap Electronics, W Wire Spool, F Field Charger |

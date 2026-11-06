@@ -11,7 +11,7 @@
 | <img src="images/dampener.png" width="24" height="24" alt=""> **Dampener** | Muzzle | Noise ×0.4, volume ×0.45, damage ×0.9 | – | Craft; South Slope reward |
 | <img src="images/heat_sink.png" width="24" height="24" alt=""> **Heat Sink** | Cooling | Heat capacity ×1.35, cooling ×1.3 | Reclaiming South Slope | Craft; South Slope reward |
 | <img src="images/cell_regulator.png" width="24" height="24" alt=""> **Cell Regulator** | Core | Energy per shot ×0.7 | Reclaiming South Slope | Craft |
-| <img src="images/overcharger.png" width="24" height="24" alt=""> **Overcharger** | Core | Damage ×1.25, heat per shot ×1.4, energy per shot ×1.2 | Reclaiming Downtown (or the Bind ending) | Craft |
+| <img src="images/overcharger.png" width="24" height="24" alt=""> **Overcharger** | Core | Damage ×1.25, heat per shot ×1.2, energy per shot ×1.2 | Reclaiming Downtown (or the Bind ending) | Craft |
 
 - **The Cell Regulator and the Overcharger share the core slot,** so pick one.
 - An attachment you find early waits for its district before the Bench will fit it.
