@@ -2,7 +2,7 @@ Building type decides the loot. Containers refill with new rolls about a week af
 
 | Item | Best sources |
 | --- | --- |
-| <img src="images/weapon_parts.png" width="24" height="24" alt=""> **Weapon Parts** | Kiln & Co. office ~51%, police armory ~45%, police stations ~25%, workshops ~13%, town halls ~9%, supply drops ~50%. Also crash sites ~35%, bosses, district rewards. No recipe |
+| <img src="images/weapon_parts.png" width="24" height="24" alt=""> **Weapon Parts** | Kiln & Co. office ~51%, police armory ~45%, police stations ~14%, workshops ~13%, town halls ~9%, supply drops ~50%. Also crash sites ~35%, bosses, district rewards. No recipe |
 | <img src="images/antibiotics.png" width="24" height="24" alt=""> **Antibiotics** | Hospital cache ~60%, hospitals ~29%, pharmacies ~16%, clinics ~13%, homes ~2%. Also Patient Zero, horde drops and the Mission reward. No recipe |
 | <img src="images/wire_spool.png" width="24" height="24" alt=""> **Wire Spools** | Homes, shops, offices, workshops, warehouses and electronics stores. Or craft from Scrap Electronics |
 | <img src="images/scrap_metal.png" width="24" height="24" alt=""> **Scrap Metal** | Almost every building, horde drops and special infected |
@@ -35,7 +35,7 @@ Big buildings that span several chunks always have the same type: a factory is a
 
 <img src="images/bldg-workshop.jpg" width="427" alt="A dark stone factory with tall glass panels">
 
-**Workshops** are the factories, the substations, and some small buildings in River Arts. The best renewable source of Weapon Parts after the police station, plus tape, scrap, nails and Wire Spools.
+**Workshops** are the factories, the substations, and some small buildings in River Arts. About as good a renewable source of Weapon Parts as the police station, plus tape, scrap, nails and Wire Spools.
 
 <img src="images/bldg-workshop-inside.jpg" width="427" alt="A factory floor lined with shelves of chests">
 

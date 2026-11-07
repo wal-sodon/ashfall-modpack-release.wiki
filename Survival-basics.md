@@ -152,7 +152,7 @@ Guns are loud, but melee makes no noise at all. The scrap melee weapons, the Nai
 
 ## Sleeping
 
-Beds work as normal at night when no zombie is near, and set your respawn point. Sleeping counts as a day survived, so new threats arrive sooner. You can't sleep on a horde night or while a district siege is set for tonight.
+**You can only sleep at home:** beds (and backpack sleeping bags) work only inside your own or your party's Bunker Core claim. Anywhere else, safe zones included, the bed refuses and doesn't set your respawn point; with no core you can't sleep at all. A host can turn this off with `/gamerule ashfall:bunker_beds_only false`. At home, beds work as normal at night when no zombie is near, and set your respawn point. Sleeping counts as a day survived, so new threats arrive sooner. You can't sleep on a horde night or while a district siege is set for tonight.
 
 - **Sleeping costs water and food.** You wake up 3 droplets thirstier and 2 shanks hungrier, as if you'd stayed up all night.
 - **You can't sleep while you're thirsty or hungry:** a bed refuses you with less than 3.5 droplets or 3.5 shanks left. Drink and eat before bed.

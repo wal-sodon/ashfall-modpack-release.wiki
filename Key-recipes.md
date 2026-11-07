@@ -1,5 +1,7 @@
 No energy gear needs mining. Two salvage parts stand in for iron, copper and redstone.
 
+Every Ashfall recipe except the two [special ones](All-recipes) (socketing a crystal, fitting a Dampener) is in the vanilla **recipe book** (the green book in the crafting and furnace screens): it unlocks as soon as you pick up one of its key ingredients. Wooden ingredients take **any wood**: oak, spruce, bamboo, crimson and the rest all work.
+
 ## Salvage basics
 
 | Result | Recipe |
@@ -33,7 +35,7 @@ Key: S Scrap Metal, E Scrap Electronics, T Duct Tape, A Alloy Plate, W Wire Spoo
 
 | Result | Pattern | Ingredients |
 | --- | --- | --- |
-| **Reinforced Planks** ×4 | <code>N&nbsp;P&nbsp;N<br>P&nbsp;N&nbsp;P<br>N&nbsp;P&nbsp;N</code> | 5 iron nuggets (N), 4 oak planks (P). Fortified |
+| **Reinforced Planks** ×4 | <code>N&nbsp;P&nbsp;N<br>P&nbsp;N&nbsp;P<br>N&nbsp;P&nbsp;N</code> | 5 iron nuggets (N), 4 planks of any kind (P). Fortified |
 | **Barricade** ×2 | <code>P&nbsp;S&nbsp;P<br>P&nbsp;S&nbsp;P</code> | 4 planks of any kind, 2 Scrap Metal |
 | <img src="images/reinforced_door.png" width="24" height="24" alt=""> **Reinforced Door** | <code>A&nbsp;A<br>P&nbsp;P<br>A&nbsp;A</code> | 4 Alloy Plate (A), 2 planks of any kind (P). Fortified, opens by hand |
 | Redstone Lamp | <code>.&nbsp;W&nbsp;.<br>W&nbsp;E&nbsp;W<br>.&nbsp;G&nbsp;.</code> | 3 W, 1 E, 1 Glass (G). Never burns out |

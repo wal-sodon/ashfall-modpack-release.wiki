@@ -1,4 +1,4 @@
-Every crafting and cooking recipe in the pack, generated from the mod's recipe files. A dot in a grid is an empty slot.
+Every crafting and cooking recipe in the pack, generated from the mod's recipe files. A dot in a grid is an empty slot. "Any planks" means planks of any wood. Every recipe here is also in the vanilla recipe book, unlocked when you pick up one of its ingredients.
 
 ## Survival and salvage
 
@@ -84,7 +84,7 @@ Every crafting and cooking recipe in the pack, generated from the mod's recipe f
 | **Soul Lantern** | <code>X&nbsp;X&nbsp;X<br>X&nbsp;E&nbsp;X<br>X&nbsp;S&nbsp;X</code> | E Scrap Electronics, S any soul fire base blocks, X Iron Nugget |
 | **Barricade** ×2 | <code>P&nbsp;S&nbsp;P<br>P&nbsp;S&nbsp;P</code> | P any planks, S Scrap Metal |
 | **Rattle Box** | <code>.&nbsp;N&nbsp;.<br>S&nbsp;G&nbsp;S<br>S&nbsp;S&nbsp;S</code> | N Iron Nugget, S Scrap Metal, G Glass Shard |
-| **Reinforced Planks** ×4 | <code>N&nbsp;P&nbsp;N<br>P&nbsp;N&nbsp;P<br>N&nbsp;P&nbsp;N</code> | N Iron Nugget, P Oak Planks |
+| **Reinforced Planks** ×4 | <code>N&nbsp;P&nbsp;N<br>P&nbsp;N&nbsp;P<br>N&nbsp;P&nbsp;N</code> | N Iron Nugget, P any planks |
 | **Spike Strip** ×2 | <code>N&nbsp;N&nbsp;N<br>S&nbsp;S&nbsp;S</code> | N Iron Nugget, S Scrap Metal |
 | **Tripline Alarm** | <code>S&nbsp;R&nbsp;S<br>N&nbsp;T&nbsp;N</code> | S Scrap Metal, R Redstone, N Iron Nugget, T String |
 
