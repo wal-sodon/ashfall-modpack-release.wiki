@@ -53,7 +53,7 @@ The day tier rises on days 14, 28, 45, 65 and 90. The siege tier is the higher o
 ## What reclaiming gives
 
 - **+20% Grid** for the whole world, up to 80% with all four.
-- **A safe compound:** the core's chunk and the chunks around it become a safe zone.
+- **A safe compound:** the core's chunk and the chunks around it become a safe zone that works like a Bunker Core claim for everyone: build, break, sleep and set up Rain Collectors there.
 - **A transit stop:** fast travel to and from the substation (see Bases).
 - **80% fewer zombies** spawning from the dark across the district.
 - **Free charging:** Field Chargers and Power Relays in the district need no cells.

@@ -45,7 +45,7 @@ The droplets above your hunger bar are your thirst. It drains 1.5× faster than 
 | **Dirty Water** | +5 | 40% chance of nausea and an 8% chance of infection |
 
 - Fill a glass bottle at any river or pond to get Dirty Water, then **cook it** in a furnace, smoker or campfire to make it clean.
-- <img src="images/rain_collector.png" width="24" height="24" alt=""> **Rain Collector** (6 Scrap Metal, 2 Duct Tape, 1 Glass Shard): put empty glass bottles in, and while rain falls on it, it fills one with clean Bottled Water every minute. It holds 4. Empty hand takes the water out. **It only goes inside your Bunker Core's area.**
+- <img src="images/rain_collector.png" width="24" height="24" alt=""> **Rain Collector** (6 Scrap Metal, 2 Duct Tape, 1 Glass Shard): put empty glass bottles in, and while rain falls on it, it fills one with clean Bottled Water every minute. It holds 4. Empty hand takes the water out. **It only goes inside your Bunker Core's area or a reclaimed substation compound.**
 - Once River Arts is reclaimed, water from inside reclaimed districts comes up clean.
 
 ## Where zombies come from
@@ -152,7 +152,7 @@ Guns are loud, but melee makes no noise at all. The scrap melee weapons, the Nai
 
 ## Sleeping
 
-**You can only sleep at home:** beds (and backpack sleeping bags) work only inside your own or your party's Bunker Core claim. Anywhere else, safe zones included, the bed refuses and doesn't set your respawn point; with no core you can't sleep at all. A host can turn this off with `/gamerule ashfall:bunker_beds_only false`. At home, beds work as normal at night when no zombie is near, and set your respawn point. Sleeping counts as a day survived, so new threats arrive sooner. You can't sleep on a horde night or while a district siege is set for tonight.
+**You can only sleep at home:** beds (and backpack sleeping bags) work only inside your own or your party's Bunker Core claim, or a reclaimed substation compound. Anywhere else, the safehouse included, the bed refuses and doesn't set your respawn point; with no core and no reclaimed district you can't sleep at all. A host can turn this off with `/gamerule ashfall:bunker_beds_only false`. At home, beds work as normal at night when no zombie is near, and set your respawn point. Sleeping counts as a day survived, so new threats arrive sooner. You can't sleep on a horde night or while a district siege is set for tonight.
 
 - **Sleeping costs water and food.** You wake up 3 droplets thirstier and 2 shanks hungrier, as if you'd stayed up all night.
 - **You can't sleep while you're thirsty or hungry:** a bed refuses you with less than 3.5 droplets or 3.5 shanks left. Drink and eat before bed.
