@@ -11,6 +11,7 @@ A reclaimed substation's compound is a safe zone that works like a Bunker Core c
 - Placing it claims an 80×80-block area for you or your party. Nothing spawns inside, and Field Chargers work.
 - The claim doesn't shield survivors or pets: zombies that get inside can hurt them and infect survivors, so wall them in on horde nights.
 - Horde waves can still break plain blocks inside the claim. Build with fortified blocks: Reinforced Planks, barricades, Reinforced Doors, iron blocks, iron bars, and iron or copper doors and trapdoors. They wear down under attack, so repair them after a horde night (see [Wear and repair](Block-and-item-stats#wear-and-repair)).
+- Sealing yourself in doesn't stop a horde night. A wave that finds no way in stands at your wall for a few seconds, then breaks through toward the core, even if it never sees anyone. Once a zombie sees you or a survivor, it goes for them instead. Zombies can't place blocks inside the claim, so they come through your walls, not over them.
 - You respawn at your core first, then your bed, then the nearest safe zone. After respawning you get 10 seconds of protection, which ends when you attack.
 - Right-click the core with an empty hand to open the **transit network** (below).
 

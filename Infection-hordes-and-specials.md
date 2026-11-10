@@ -16,7 +16,7 @@ Zombie hits can infect you: about 6% per hit, less with armour (each armour poin
 
 ## Horde nights
 
-**You can't sleep on a horde night** (from sunset to dawn) **or while a district siege is set for tonight.** About every 6 nights from night 7, a siren sounds 150 seconds before dark. Waves spawn 40–64 blocks away and come for your Bunker Core, or for you. Horde nights get harder as days pass and as you relight districts.
+**You can't sleep on a horde night** (from sunset to dawn) **or while a district siege is set for tonight.** About every 6 nights from night 7, a siren sounds 150 seconds before dark. Waves spawn 40–64 blocks away and come for your Bunker Core, or for you. A wave heading for your core breaks through any wall in its way. With no core, or more than 96 blocks from it, the wave hunts you instead. Horde nights get harder as days pass and as you relight districts.
 
 ## Special infected
 
